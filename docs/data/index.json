@@ -4,7 +4,7 @@
   "name": "Six Flags Great Adventure",
   "timezone": "America/New_York"
  },
- "generated_at": "2026-11-28T16:03:26+00:00",
+ "generated_at": "2026-11-28T21:30:01+00:00",
  "rides": [
   {
    "id": 3231,
@@ -960,6 +960,12 @@
    "path": "raw/2026/2026-11-27.csv",
    "rows": 1736,
    "bytes": 185445
+  },
+  {
+   "date": "2026-11-28",
+   "path": "raw/2026/2026-11-28.csv",
+   "rows": 744,
+   "bytes": 79312
   }
  ]
 }
