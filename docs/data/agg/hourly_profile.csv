@@ -1,19 +1,21 @@
 ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,max_wait,pct_open,open_samples,samples,days_counted
-3231,Air Jumbo,0,Monday,2,,,,0.0,0,27,0
-3231,Air Jumbo,0,Monday,3,,,,0.0,0,35,0
+3231,Air Jumbo,0,Monday,2,,,,0.0,0,19,0
+3231,Air Jumbo,0,Monday,3,,,,0.0,0,31,0
 3231,Air Jumbo,0,Monday,4,,,,0.0,0,68,0
 3231,Air Jumbo,0,Monday,5,,,,0.0,0,17,0
 3231,Air Jumbo,0,Monday,6,,,,0.0,0,7,0
+3231,Air Jumbo,0,Monday,7,,,,0.0,0,5,0
+3231,Air Jumbo,0,Monday,8,,,,0.0,0,7,0
 3231,Air Jumbo,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3231,Air Jumbo,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3231,Air Jumbo,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3231,Air Jumbo,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3231,Air Jumbo,0,Monday,15,,,,0.0,0,30,0
+3231,Air Jumbo,0,Monday,16,,,,0.0,0,10,0
 3231,Air Jumbo,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3231,Air Jumbo,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3231,Air Jumbo,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3231,Air Jumbo,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3231,Air Jumbo,0,Monday,21,,,,0.0,0,30,0
-3231,Air Jumbo,0,Monday,22,,,,0.0,0,53,0
+3231,Air Jumbo,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3231,Air Jumbo,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3231,Air Jumbo,0,Monday,21,,,,0.0,0,28,0
+3231,Air Jumbo,0,Monday,22,,,,0.0,0,43,0
 3231,Air Jumbo,0,Monday,23,,,,0.0,0,22,0
 3231,Air Jumbo,1,Tuesday,0,,,,0.0,0,15,0
 3231,Air Jumbo,1,Tuesday,1,,,,0.0,0,14,0
@@ -122,29 +124,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3231,Air Jumbo,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3231,Air Jumbo,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3231,Air Jumbo,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3231,Air Jumbo,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3231,Air Jumbo,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3231,Air Jumbo,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3231,Air Jumbo,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3231,Air Jumbo,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3231,Air Jumbo,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3231,Air Jumbo,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3231,Air Jumbo,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3231,Air Jumbo,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3231,Air Jumbo,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3231,Air Jumbo,6,Sunday,23,,,,0.0,0,12,0
-3232,Air Safari,0,Monday,2,,,,0.0,0,27,0
-3232,Air Safari,0,Monday,3,,,,0.0,0,35,0
+3232,Air Safari,0,Monday,2,,,,0.0,0,19,0
+3232,Air Safari,0,Monday,3,,,,0.0,0,31,0
 3232,Air Safari,0,Monday,4,,,,0.0,0,68,0
 3232,Air Safari,0,Monday,5,,,,0.0,0,17,0
 3232,Air Safari,0,Monday,6,,,,0.0,0,7,0
+3232,Air Safari,0,Monday,7,,,,0.0,0,5,0
+3232,Air Safari,0,Monday,8,,,,0.0,0,7,0
 3232,Air Safari,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3232,Air Safari,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3232,Air Safari,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3232,Air Safari,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3232,Air Safari,0,Monday,15,,,,0.0,0,30,0
+3232,Air Safari,0,Monday,16,,,,0.0,0,10,0
 3232,Air Safari,0,Monday,17,0.0,0.0,0,26.3,10,38,1
 3232,Air Safari,0,Monday,18,0.0,0.0,0,3.9,2,51,1
-3232,Air Safari,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3232,Air Safari,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3232,Air Safari,0,Monday,21,,,,0.0,0,30,0
-3232,Air Safari,0,Monday,22,,,,0.0,0,53,0
+3232,Air Safari,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3232,Air Safari,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3232,Air Safari,0,Monday,21,,,,0.0,0,28,0
+3232,Air Safari,0,Monday,22,,,,0.0,0,43,0
 3232,Air Safari,0,Monday,23,,,,0.0,0,22,0
 3232,Air Safari,1,Tuesday,0,,,,0.0,0,15,0
 3232,Air Safari,1,Tuesday,1,,,,0.0,0,14,0
@@ -253,13 +257,13 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3232,Air Safari,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3232,Air Safari,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3232,Air Safari,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3232,Air Safari,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3232,Air Safari,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3232,Air Safari,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3232,Air Safari,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3232,Air Safari,6,Sunday,19,0.0,0.0,0,88.2,45,51,9
 3232,Air Safari,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3232,Air Safari,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3232,Air Safari,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3232,Air Safari,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3232,Air Safari,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3232,Air Safari,6,Sunday,23,,,,0.0,0,12,0
 13929,Army of the Dead,0,Monday,2,,,,0.0,0,10,0
 13929,Army of the Dead,0,Monday,3,,,,0.0,0,27,0
@@ -267,6 +271,8 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13929,Army of the Dead,0,Monday,4,,,,0.0,0,45,0
 13929,Army of the Dead,0,Monday,5,,,,0.0,0,17,0
 13929,Army of the Dead,0,Monday,6,,,,0.0,0,7,0
+13929,Army of the Dead,0,Monday,7,,,,0.0,0,5,0
+13929,Army of the Dead,0,Monday,8,,,,0.0,0,7,0
 17721,Army of the Dead,0,Monday,14,,,,0.0,0,8,0
 13929,Army of the Dead,0,Monday,14,,,,0.0,0,3,0
 17721,Army of the Dead,0,Monday,15,,,,0.0,0,4,0
@@ -440,7 +446,7 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17721,Army of the Dead,6,Sunday,15,,,,0.0,0,10,0
 13929,Army of the Dead,6,Sunday,15,,,,0.0,0,30,0
 17721,Army of the Dead,6,Sunday,16,,,,0.0,0,2,0
-13929,Army of the Dead,6,Sunday,16,,,,0.0,0,22,0
+13929,Army of the Dead,6,Sunday,16,,,,0.0,0,34,0
 17721,Army of the Dead,6,Sunday,17,,,,0.0,0,4,0
 13929,Army of the Dead,6,Sunday,17,,,,0.0,0,46,0
 17721,Army of the Dead,6,Sunday,18,0.0,0.0,0,75.0,6,8,1
@@ -449,9 +455,9 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13929,Army of the Dead,6,Sunday,19,0.0,0.0,0,83.3,30,36,4
 17721,Army of the Dead,6,Sunday,20,0.0,0.0,0,100.0,8,8,1
 13929,Army of the Dead,6,Sunday,20,0.0,0.0,0,66.7,28,42,6
-13929,Army of the Dead,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
+13929,Army of the Dead,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
 17721,Army of the Dead,6,Sunday,22,,,,0.0,0,9,0
-13929,Army of the Dead,6,Sunday,22,0.0,0.0,0,11.6,5,43,2
+13929,Army of the Dead,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
 17721,Army of the Dead,6,Sunday,23,,,,0.0,0,3,0
 13929,Army of the Dead,6,Sunday,23,,,,0.0,0,5,0
 13932,Asylum,0,Monday,2,,,,0.0,0,10,0
@@ -460,6 +466,8 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13932,Asylum,0,Monday,4,,,,0.0,0,45,0
 13932,Asylum,0,Monday,5,,,,0.0,0,17,0
 13932,Asylum,0,Monday,6,,,,0.0,0,7,0
+13932,Asylum,0,Monday,7,,,,0.0,0,5,0
+13932,Asylum,0,Monday,8,,,,0.0,0,7,0
 17723,Asylum,0,Monday,14,,,,0.0,0,8,0
 13932,Asylum,0,Monday,14,,,,0.0,0,3,0
 17723,Asylum,0,Monday,15,,,,0.0,0,4,0
@@ -633,7 +641,7 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17723,Asylum,6,Sunday,15,,,,0.0,0,10,0
 13932,Asylum,6,Sunday,15,,,,0.0,0,30,0
 17723,Asylum,6,Sunday,16,,,,0.0,0,2,0
-13932,Asylum,6,Sunday,16,,,,0.0,0,22,0
+13932,Asylum,6,Sunday,16,,,,0.0,0,34,0
 17723,Asylum,6,Sunday,17,,,,0.0,0,4,0
 13932,Asylum,6,Sunday,17,,,,0.0,0,46,0
 17723,Asylum,6,Sunday,18,,,,0.0,0,8,0
@@ -642,26 +650,28 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13932,Asylum,6,Sunday,19,0.0,0.0,0,83.3,30,36,4
 17723,Asylum,6,Sunday,20,0.0,0.0,0,100.0,8,8,1
 13932,Asylum,6,Sunday,20,0.0,0.0,0,66.7,28,42,6
-13932,Asylum,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
+13932,Asylum,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
 17723,Asylum,6,Sunday,22,,,,0.0,0,9,0
-13932,Asylum,6,Sunday,22,0.0,0.0,0,11.6,5,43,2
+13932,Asylum,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
 17723,Asylum,6,Sunday,23,,,,0.0,0,3,0
 13932,Asylum,6,Sunday,23,,,,0.0,0,5,0
-10461,Barnstormer,0,Monday,2,,,,0.0,0,27,0
-10461,Barnstormer,0,Monday,3,,,,0.0,0,35,0
+10461,Barnstormer,0,Monday,2,,,,0.0,0,19,0
+10461,Barnstormer,0,Monday,3,,,,0.0,0,31,0
 10461,Barnstormer,0,Monday,4,,,,0.0,0,68,0
 10461,Barnstormer,0,Monday,5,,,,0.0,0,17,0
 10461,Barnstormer,0,Monday,6,,,,0.0,0,7,0
+10461,Barnstormer,0,Monday,7,,,,0.0,0,5,0
+10461,Barnstormer,0,Monday,8,,,,0.0,0,7,0
 10461,Barnstormer,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 10461,Barnstormer,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-10461,Barnstormer,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-10461,Barnstormer,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+10461,Barnstormer,0,Monday,15,,,,0.0,0,30,0
+10461,Barnstormer,0,Monday,16,,,,0.0,0,10,0
 10461,Barnstormer,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 10461,Barnstormer,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-10461,Barnstormer,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-10461,Barnstormer,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-10461,Barnstormer,0,Monday,21,,,,0.0,0,30,0
-10461,Barnstormer,0,Monday,22,,,,0.0,0,53,0
+10461,Barnstormer,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+10461,Barnstormer,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+10461,Barnstormer,0,Monday,21,,,,0.0,0,28,0
+10461,Barnstormer,0,Monday,22,,,,0.0,0,43,0
 10461,Barnstormer,0,Monday,23,,,,0.0,0,22,0
 10461,Barnstormer,1,Tuesday,0,,,,0.0,0,15,0
 10461,Barnstormer,1,Tuesday,1,,,,0.0,0,14,0
@@ -770,29 +780,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 10461,Barnstormer,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 10461,Barnstormer,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 10461,Barnstormer,6,Sunday,15,0.0,0.0,0,96.4,53,55,7
-10461,Barnstormer,6,Sunday,16,0.0,0.0,0,93.9,31,33,6
+10461,Barnstormer,6,Sunday,16,0.0,0.0,0,95.6,43,45,7
 10461,Barnstormer,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 10461,Barnstormer,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 10461,Barnstormer,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 10461,Barnstormer,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-10461,Barnstormer,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-10461,Barnstormer,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+10461,Barnstormer,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+10461,Barnstormer,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 10461,Barnstormer,6,Sunday,23,,,,0.0,0,12,0
-17425,Barrels O’ Fun,0,Monday,2,,,,0.0,0,27,0
-17425,Barrels O’ Fun,0,Monday,3,,,,0.0,0,35,0
+17425,Barrels O’ Fun,0,Monday,2,,,,0.0,0,19,0
+17425,Barrels O’ Fun,0,Monday,3,,,,0.0,0,31,0
 17425,Barrels O’ Fun,0,Monday,4,,,,0.0,0,68,0
 17425,Barrels O’ Fun,0,Monday,5,,,,0.0,0,17,0
 17425,Barrels O’ Fun,0,Monday,6,,,,0.0,0,7,0
+17425,Barrels O’ Fun,0,Monday,7,,,,0.0,0,5,0
+17425,Barrels O’ Fun,0,Monday,8,,,,0.0,0,7,0
 17425,Barrels O’ Fun,0,Monday,13,10.0,10.0,10,100.0,1,1,1
 17425,Barrels O’ Fun,0,Monday,14,10.0,10.0,10,35.5,11,31,1
-17425,Barrels O’ Fun,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-17425,Barrels O’ Fun,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+17425,Barrels O’ Fun,0,Monday,15,,,,0.0,0,30,0
+17425,Barrels O’ Fun,0,Monday,16,,,,0.0,0,10,0
 17425,Barrels O’ Fun,0,Monday,17,45.0,45.0,45,31.6,12,38,2
 17425,Barrels O’ Fun,0,Monday,18,45.0,45.0,45,11.8,6,51,2
-17425,Barrels O’ Fun,0,Monday,19,8.9,20.0,45,35.0,14,40,2
-17425,Barrels O’ Fun,0,Monday,20,27.0,45.0,45,12.8,5,39,2
-17425,Barrels O’ Fun,0,Monday,21,,,,0.0,0,30,0
-17425,Barrels O’ Fun,0,Monday,22,,,,0.0,0,53,0
+17425,Barrels O’ Fun,0,Monday,19,25.0,45.0,45,16.1,5,31,1
+17425,Barrels O’ Fun,0,Monday,20,45.0,45.0,45,8.3,3,36,1
+17425,Barrels O’ Fun,0,Monday,21,,,,0.0,0,28,0
+17425,Barrels O’ Fun,0,Monday,22,,,,0.0,0,43,0
 17425,Barrels O’ Fun,0,Monday,23,,,,0.0,0,22,0
 17425,Barrels O’ Fun,1,Tuesday,0,,,,0.0,0,15,0
 17425,Barrels O’ Fun,1,Tuesday,1,,,,0.0,0,14,0
@@ -901,29 +913,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17425,Barrels O’ Fun,6,Sunday,13,6.0,15.0,50,60.0,42,70,6
 17425,Barrels O’ Fun,6,Sunday,14,17.6,50.0,50,62.8,27,43,5
 17425,Barrels O’ Fun,6,Sunday,15,10.4,45.0,45,94.5,52,55,7
-17425,Barrels O’ Fun,6,Sunday,16,23.3,50.0,50,72.7,24,33,5
+17425,Barrels O’ Fun,6,Sunday,16,23.9,50.0,50,80.0,36,45,6
 17425,Barrels O’ Fun,6,Sunday,17,38.3,75.0,75,82.8,48,58,8
 17425,Barrels O’ Fun,6,Sunday,18,35.0,60.0,75,86.3,44,51,9
 17425,Barrels O’ Fun,6,Sunday,19,40.5,90.0,90,78.4,40,51,8
 17425,Barrels O’ Fun,6,Sunday,20,28.0,60.0,75,63.5,40,63,9
-17425,Barrels O’ Fun,6,Sunday,21,16.6,45.0,45,76.1,35,46,5
-17425,Barrels O’ Fun,6,Sunday,22,10.0,20.0,20,9.8,6,61,3
+17425,Barrels O’ Fun,6,Sunday,21,16.6,45.0,45,71.4,35,49,5
+17425,Barrels O’ Fun,6,Sunday,22,10.0,20.0,20,8.6,6,70,3
 17425,Barrels O’ Fun,6,Sunday,23,,,,0.0,0,12,0
-3233,BATMAN™ The Ride,0,Monday,2,,,,0.0,0,27,0
-3233,BATMAN™ The Ride,0,Monday,3,,,,0.0,0,35,0
+3233,BATMAN™ The Ride,0,Monday,2,,,,0.0,0,19,0
+3233,BATMAN™ The Ride,0,Monday,3,,,,0.0,0,31,0
 3233,BATMAN™ The Ride,0,Monday,4,,,,0.0,0,68,0
 3233,BATMAN™ The Ride,0,Monday,5,,,,0.0,0,17,0
 3233,BATMAN™ The Ride,0,Monday,6,,,,0.0,0,7,0
+3233,BATMAN™ The Ride,0,Monday,7,,,,0.0,0,5,0
+3233,BATMAN™ The Ride,0,Monday,8,,,,0.0,0,7,0
 3233,BATMAN™ The Ride,0,Monday,13,,,,0.0,0,1,0
 3233,BATMAN™ The Ride,0,Monday,14,18.9,25.0,25,29.0,9,31,1
-3233,BATMAN™ The Ride,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3233,BATMAN™ The Ride,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3233,BATMAN™ The Ride,0,Monday,15,,,,0.0,0,30,0
+3233,BATMAN™ The Ride,0,Monday,16,,,,0.0,0,10,0
 3233,BATMAN™ The Ride,0,Monday,17,14.7,25.0,25,44.7,17,38,2
 3233,BATMAN™ The Ride,0,Monday,18,7.1,25.0,25,13.7,7,51,2
-3233,BATMAN™ The Ride,0,Monday,19,1.8,5.0,5,35.0,14,40,2
-3233,BATMAN™ The Ride,0,Monday,20,3.0,5.0,5,12.8,5,39,2
-3233,BATMAN™ The Ride,0,Monday,21,,,,0.0,0,30,0
-3233,BATMAN™ The Ride,0,Monday,22,,,,0.0,0,53,0
+3233,BATMAN™ The Ride,0,Monday,19,5.0,5.0,5,16.1,5,31,1
+3233,BATMAN™ The Ride,0,Monday,20,5.0,5.0,5,8.3,3,36,1
+3233,BATMAN™ The Ride,0,Monday,21,,,,0.0,0,28,0
+3233,BATMAN™ The Ride,0,Monday,22,,,,0.0,0,43,0
 3233,BATMAN™ The Ride,0,Monday,23,,,,0.0,0,22,0
 3233,BATMAN™ The Ride,1,Tuesday,0,,,,0.0,0,15,0
 3233,BATMAN™ The Ride,1,Tuesday,1,,,,0.0,0,14,0
@@ -1032,13 +1046,13 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3233,BATMAN™ The Ride,6,Sunday,13,4.7,0.0,75,45.7,32,70,5
 3233,BATMAN™ The Ride,6,Sunday,14,30.7,75.0,75,53.5,23,43,4
 3233,BATMAN™ The Ride,6,Sunday,15,11.2,60.0,60,61.8,34,55,5
-3233,BATMAN™ The Ride,6,Sunday,16,27.2,60.0,90,97.0,32,33,5
+3233,BATMAN™ The Ride,6,Sunday,16,19.8,60.0,90,97.8,44,45,6
 3233,BATMAN™ The Ride,6,Sunday,17,12.6,30.0,90,65.5,38,58,8
 3233,BATMAN™ The Ride,6,Sunday,18,38.4,90.0,90,84.3,43,51,7
 3233,BATMAN™ The Ride,6,Sunday,19,28.9,60.0,75,88.2,45,51,8
 3233,BATMAN™ The Ride,6,Sunday,20,29.7,75.0,75,58.7,37,63,8
-3233,BATMAN™ The Ride,6,Sunday,21,11.4,30.0,30,60.9,28,46,4
-3233,BATMAN™ The Ride,6,Sunday,22,16.7,30.0,30,9.8,6,61,3
+3233,BATMAN™ The Ride,6,Sunday,21,11.4,30.0,30,57.1,28,49,4
+3233,BATMAN™ The Ride,6,Sunday,22,16.7,30.0,30,8.6,6,70,3
 3233,BATMAN™ The Ride,6,Sunday,23,,,,0.0,0,12,0
 13933,Big Top Terror,0,Monday,2,,,,0.0,0,10,0
 13933,Big Top Terror,0,Monday,3,,,,0.0,0,27,0
@@ -1046,6 +1060,8 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13933,Big Top Terror,0,Monday,4,,,,0.0,0,45,0
 13933,Big Top Terror,0,Monday,5,,,,0.0,0,17,0
 13933,Big Top Terror,0,Monday,6,,,,0.0,0,7,0
+13933,Big Top Terror,0,Monday,7,,,,0.0,0,5,0
+13933,Big Top Terror,0,Monday,8,,,,0.0,0,7,0
 17722,Big Top Terror,0,Monday,14,,,,0.0,0,8,0
 13933,Big Top Terror,0,Monday,14,,,,0.0,0,3,0
 17722,Big Top Terror,0,Monday,15,,,,0.0,0,4,0
@@ -1219,7 +1235,7 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17722,Big Top Terror,6,Sunday,15,,,,0.0,0,10,0
 13933,Big Top Terror,6,Sunday,15,,,,0.0,0,30,0
 17722,Big Top Terror,6,Sunday,16,,,,0.0,0,2,0
-13933,Big Top Terror,6,Sunday,16,,,,0.0,0,22,0
+13933,Big Top Terror,6,Sunday,16,,,,0.0,0,34,0
 17722,Big Top Terror,6,Sunday,17,,,,0.0,0,4,0
 13933,Big Top Terror,6,Sunday,17,,,,0.0,0,46,0
 17722,Big Top Terror,6,Sunday,18,,,,0.0,0,8,0
@@ -1228,26 +1244,28 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13933,Big Top Terror,6,Sunday,19,0.0,0.0,0,83.3,30,36,4
 17722,Big Top Terror,6,Sunday,20,0.0,0.0,0,100.0,8,8,1
 13933,Big Top Terror,6,Sunday,20,0.0,0.0,0,66.7,28,42,6
-13933,Big Top Terror,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
+13933,Big Top Terror,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
 17722,Big Top Terror,6,Sunday,22,,,,0.0,0,9,0
-13933,Big Top Terror,6,Sunday,22,0.0,0.0,0,11.6,5,43,2
+13933,Big Top Terror,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
 17722,Big Top Terror,6,Sunday,23,,,,0.0,0,3,0
 13933,Big Top Terror,6,Sunday,23,,,,0.0,0,5,0
-3270,Buccaneer,0,Monday,2,,,,0.0,0,27,0
-3270,Buccaneer,0,Monday,3,,,,0.0,0,35,0
+3270,Buccaneer,0,Monday,2,,,,0.0,0,19,0
+3270,Buccaneer,0,Monday,3,,,,0.0,0,31,0
 3270,Buccaneer,0,Monday,4,,,,0.0,0,68,0
 3270,Buccaneer,0,Monday,5,,,,0.0,0,17,0
 3270,Buccaneer,0,Monday,6,,,,0.0,0,7,0
+3270,Buccaneer,0,Monday,7,,,,0.0,0,5,0
+3270,Buccaneer,0,Monday,8,,,,0.0,0,7,0
 3270,Buccaneer,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3270,Buccaneer,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3270,Buccaneer,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3270,Buccaneer,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3270,Buccaneer,0,Monday,15,,,,0.0,0,30,0
+3270,Buccaneer,0,Monday,16,,,,0.0,0,10,0
 3270,Buccaneer,0,Monday,17,0.0,0.0,0,39.5,15,38,2
 3270,Buccaneer,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3270,Buccaneer,0,Monday,19,1.1,5.0,5,35.0,14,40,2
-3270,Buccaneer,0,Monday,20,3.0,5.0,5,12.8,5,39,2
-3270,Buccaneer,0,Monday,21,,,,0.0,0,30,0
-3270,Buccaneer,0,Monday,22,,,,0.0,0,53,0
+3270,Buccaneer,0,Monday,19,3.0,5.0,5,16.1,5,31,1
+3270,Buccaneer,0,Monday,20,5.0,5.0,5,8.3,3,36,1
+3270,Buccaneer,0,Monday,21,,,,0.0,0,28,0
+3270,Buccaneer,0,Monday,22,,,,0.0,0,43,0
 3270,Buccaneer,0,Monday,23,,,,0.0,0,22,0
 3270,Buccaneer,1,Tuesday,0,,,,0.0,0,15,0
 3270,Buccaneer,1,Tuesday,1,,,,0.0,0,14,0
@@ -1356,29 +1374,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3270,Buccaneer,6,Sunday,13,1.7,5.0,10,85.7,60,70,8
 3270,Buccaneer,6,Sunday,14,1.0,5.0,5,67.4,29,43,6
 3270,Buccaneer,6,Sunday,15,2.4,10.0,15,100.0,55,55,7
-3270,Buccaneer,6,Sunday,16,2.2,10.0,10,87.9,29,33,6
+3270,Buccaneer,6,Sunday,16,1.6,5.0,10,91.1,41,45,7
 3270,Buccaneer,6,Sunday,17,6.0,20.0,20,94.8,55,58,9
 3270,Buccaneer,6,Sunday,18,3.5,10.0,20,100.0,51,51,9
 3270,Buccaneer,6,Sunday,19,3.6,15.0,15,90.2,46,51,9
 3270,Buccaneer,6,Sunday,20,4.1,10.0,15,63.5,40,63,9
-3270,Buccaneer,6,Sunday,21,4.0,15.0,15,76.1,35,46,5
-3270,Buccaneer,6,Sunday,22,7.5,15.0,15,9.8,6,61,3
+3270,Buccaneer,6,Sunday,21,4.0,15.0,15,71.4,35,49,5
+3270,Buccaneer,6,Sunday,22,7.5,15.0,15,8.6,6,70,3
 3270,Buccaneer,6,Sunday,23,,,,0.0,0,12,0
-3275,Bugaboo,0,Monday,2,,,,0.0,0,27,0
-3275,Bugaboo,0,Monday,3,,,,0.0,0,35,0
+3275,Bugaboo,0,Monday,2,,,,0.0,0,19,0
+3275,Bugaboo,0,Monday,3,,,,0.0,0,31,0
 3275,Bugaboo,0,Monday,4,,,,0.0,0,68,0
 3275,Bugaboo,0,Monday,5,,,,0.0,0,17,0
 3275,Bugaboo,0,Monday,6,,,,0.0,0,7,0
+3275,Bugaboo,0,Monday,7,,,,0.0,0,5,0
+3275,Bugaboo,0,Monday,8,,,,0.0,0,7,0
 3275,Bugaboo,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3275,Bugaboo,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3275,Bugaboo,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3275,Bugaboo,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3275,Bugaboo,0,Monday,15,,,,0.0,0,30,0
+3275,Bugaboo,0,Monday,16,,,,0.0,0,10,0
 3275,Bugaboo,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3275,Bugaboo,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3275,Bugaboo,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3275,Bugaboo,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3275,Bugaboo,0,Monday,21,,,,0.0,0,30,0
-3275,Bugaboo,0,Monday,22,,,,0.0,0,53,0
+3275,Bugaboo,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3275,Bugaboo,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3275,Bugaboo,0,Monday,21,,,,0.0,0,28,0
+3275,Bugaboo,0,Monday,22,,,,0.0,0,43,0
 3275,Bugaboo,0,Monday,23,,,,0.0,0,22,0
 3275,Bugaboo,1,Tuesday,0,,,,0.0,0,15,0
 3275,Bugaboo,1,Tuesday,1,,,,0.0,0,14,0
@@ -1487,29 +1507,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3275,Bugaboo,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3275,Bugaboo,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3275,Bugaboo,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3275,Bugaboo,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3275,Bugaboo,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3275,Bugaboo,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3275,Bugaboo,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3275,Bugaboo,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3275,Bugaboo,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3275,Bugaboo,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3275,Bugaboo,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3275,Bugaboo,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3275,Bugaboo,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3275,Bugaboo,6,Sunday,23,,,,0.0,0,12,0
-3277,Bugs Bunny Camp Carousel,0,Monday,2,,,,0.0,0,27,0
-3277,Bugs Bunny Camp Carousel,0,Monday,3,,,,0.0,0,35,0
+3277,Bugs Bunny Camp Carousel,0,Monday,2,,,,0.0,0,19,0
+3277,Bugs Bunny Camp Carousel,0,Monday,3,,,,0.0,0,31,0
 3277,Bugs Bunny Camp Carousel,0,Monday,4,,,,0.0,0,68,0
 3277,Bugs Bunny Camp Carousel,0,Monday,5,,,,0.0,0,17,0
 3277,Bugs Bunny Camp Carousel,0,Monday,6,,,,0.0,0,7,0
+3277,Bugs Bunny Camp Carousel,0,Monday,7,,,,0.0,0,5,0
+3277,Bugs Bunny Camp Carousel,0,Monday,8,,,,0.0,0,7,0
 3277,Bugs Bunny Camp Carousel,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3277,Bugs Bunny Camp Carousel,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3277,Bugs Bunny Camp Carousel,0,Monday,15,,,,0.0,0,39,0
-3277,Bugs Bunny Camp Carousel,0,Monday,16,,,,0.0,0,13,0
+3277,Bugs Bunny Camp Carousel,0,Monday,15,,,,0.0,0,30,0
+3277,Bugs Bunny Camp Carousel,0,Monday,16,,,,0.0,0,10,0
 3277,Bugs Bunny Camp Carousel,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3277,Bugs Bunny Camp Carousel,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3277,Bugs Bunny Camp Carousel,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3277,Bugs Bunny Camp Carousel,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3277,Bugs Bunny Camp Carousel,0,Monday,21,,,,0.0,0,30,0
-3277,Bugs Bunny Camp Carousel,0,Monday,22,,,,0.0,0,53,0
+3277,Bugs Bunny Camp Carousel,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3277,Bugs Bunny Camp Carousel,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3277,Bugs Bunny Camp Carousel,0,Monday,21,,,,0.0,0,28,0
+3277,Bugs Bunny Camp Carousel,0,Monday,22,,,,0.0,0,43,0
 3277,Bugs Bunny Camp Carousel,0,Monday,23,,,,0.0,0,22,0
 3277,Bugs Bunny Camp Carousel,1,Tuesday,0,,,,0.0,0,15,0
 3277,Bugs Bunny Camp Carousel,1,Tuesday,1,,,,0.0,0,14,0
@@ -1618,29 +1640,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3277,Bugs Bunny Camp Carousel,6,Sunday,13,0.0,0.0,0,70.0,49,70,7
 3277,Bugs Bunny Camp Carousel,6,Sunday,14,0.0,0.0,0,41.9,18,43,4
 3277,Bugs Bunny Camp Carousel,6,Sunday,15,0.0,0.0,0,74.5,41,55,5
-3277,Bugs Bunny Camp Carousel,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3277,Bugs Bunny Camp Carousel,6,Sunday,16,0.0,0.0,0,73.3,33,45,6
 3277,Bugs Bunny Camp Carousel,6,Sunday,17,0.0,0.0,0,67.2,39,58,8
 3277,Bugs Bunny Camp Carousel,6,Sunday,18,0.0,0.0,0,52.9,27,51,6
 3277,Bugs Bunny Camp Carousel,6,Sunday,19,0.0,0.0,0,41.2,21,51,3
 3277,Bugs Bunny Camp Carousel,6,Sunday,20,0.0,0.0,0,12.7,8,63,3
-3277,Bugs Bunny Camp Carousel,6,Sunday,21,0.0,0.0,0,30.4,14,46,2
-3277,Bugs Bunny Camp Carousel,6,Sunday,22,0.0,0.0,0,4.9,3,61,2
+3277,Bugs Bunny Camp Carousel,6,Sunday,21,0.0,0.0,0,28.6,14,49,2
+3277,Bugs Bunny Camp Carousel,6,Sunday,22,0.0,0.0,0,4.3,3,70,2
 3277,Bugs Bunny Camp Carousel,6,Sunday,23,,,,0.0,0,12,0
-3279,Bugs Bunny Ranger Pilots,0,Monday,2,,,,0.0,0,27,0
-3279,Bugs Bunny Ranger Pilots,0,Monday,3,,,,0.0,0,35,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,2,,,,0.0,0,19,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,3,,,,0.0,0,31,0
 3279,Bugs Bunny Ranger Pilots,0,Monday,4,,,,0.0,0,68,0
 3279,Bugs Bunny Ranger Pilots,0,Monday,5,,,,0.0,0,17,0
 3279,Bugs Bunny Ranger Pilots,0,Monday,6,,,,0.0,0,7,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,7,,,,0.0,0,5,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,8,,,,0.0,0,7,0
 3279,Bugs Bunny Ranger Pilots,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3279,Bugs Bunny Ranger Pilots,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3279,Bugs Bunny Ranger Pilots,0,Monday,15,,,,0.0,0,39,0
-3279,Bugs Bunny Ranger Pilots,0,Monday,16,,,,0.0,0,13,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,15,,,,0.0,0,30,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,16,,,,0.0,0,10,0
 3279,Bugs Bunny Ranger Pilots,0,Monday,17,0.0,0.0,0,34.2,13,38,2
 3279,Bugs Bunny Ranger Pilots,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3279,Bugs Bunny Ranger Pilots,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3279,Bugs Bunny Ranger Pilots,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3279,Bugs Bunny Ranger Pilots,0,Monday,21,,,,0.0,0,30,0
-3279,Bugs Bunny Ranger Pilots,0,Monday,22,,,,0.0,0,53,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3279,Bugs Bunny Ranger Pilots,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3279,Bugs Bunny Ranger Pilots,0,Monday,21,,,,0.0,0,28,0
+3279,Bugs Bunny Ranger Pilots,0,Monday,22,,,,0.0,0,43,0
 3279,Bugs Bunny Ranger Pilots,0,Monday,23,,,,0.0,0,22,0
 3279,Bugs Bunny Ranger Pilots,1,Tuesday,0,,,,0.0,0,15,0
 3279,Bugs Bunny Ranger Pilots,1,Tuesday,1,,,,0.0,0,14,0
@@ -1749,19 +1773,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3279,Bugs Bunny Ranger Pilots,6,Sunday,13,0.0,0.0,0,70.0,49,70,7
 3279,Bugs Bunny Ranger Pilots,6,Sunday,14,0.0,0.0,0,32.6,14,43,3
 3279,Bugs Bunny Ranger Pilots,6,Sunday,15,0.0,0.0,0,60.0,33,55,4
-3279,Bugs Bunny Ranger Pilots,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3279,Bugs Bunny Ranger Pilots,6,Sunday,16,0.0,0.0,0,73.3,33,45,6
 3279,Bugs Bunny Ranger Pilots,6,Sunday,17,0.0,0.0,0,50.0,29,58,7
 3279,Bugs Bunny Ranger Pilots,6,Sunday,18,0.0,0.0,0,49.0,25,51,5
 3279,Bugs Bunny Ranger Pilots,6,Sunday,19,0.0,0.0,0,41.2,21,51,3
 3279,Bugs Bunny Ranger Pilots,6,Sunday,20,0.0,0.0,0,12.7,8,63,3
-3279,Bugs Bunny Ranger Pilots,6,Sunday,21,0.0,0.0,0,30.4,14,46,2
-3279,Bugs Bunny Ranger Pilots,6,Sunday,22,0.0,0.0,0,4.9,3,61,2
+3279,Bugs Bunny Ranger Pilots,6,Sunday,21,0.0,0.0,0,28.6,14,49,2
+3279,Bugs Bunny Ranger Pilots,6,Sunday,22,0.0,0.0,0,4.3,3,70,2
 3279,Bugs Bunny Ranger Pilots,6,Sunday,23,,,,0.0,0,12,0
 17766,CarnEvil,0,Monday,2,,,,0.0,0,10,0
 17766,CarnEvil,0,Monday,3,,,,0.0,0,27,0
 17766,CarnEvil,0,Monday,4,,,,0.0,0,57,0
 17766,CarnEvil,0,Monday,5,,,,0.0,0,17,0
 17766,CarnEvil,0,Monday,6,,,,0.0,0,7,0
+17766,CarnEvil,0,Monday,7,,,,0.0,0,5,0
+17766,CarnEvil,0,Monday,8,,,,0.0,0,7,0
 17766,CarnEvil,0,Monday,14,,,,0.0,0,11,0
 17766,CarnEvil,0,Monday,15,,,,0.0,0,27,0
 17766,CarnEvil,0,Monday,16,,,,0.0,0,10,0
@@ -1872,29 +1898,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17766,CarnEvil,6,Sunday,13,,,,0.0,0,60,0
 17766,CarnEvil,6,Sunday,14,,,,0.0,0,33,0
 17766,CarnEvil,6,Sunday,15,,,,0.0,0,40,0
-17766,CarnEvil,6,Sunday,16,,,,0.0,0,24,0
+17766,CarnEvil,6,Sunday,16,,,,0.0,0,36,0
 17766,CarnEvil,6,Sunday,17,,,,0.0,0,50,0
 17766,CarnEvil,6,Sunday,18,0.0,0.0,0,22.9,8,35,1
 17766,CarnEvil,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17766,CarnEvil,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17766,CarnEvil,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17766,CarnEvil,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17766,CarnEvil,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17766,CarnEvil,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17766,CarnEvil,6,Sunday,23,,,,0.0,0,8,0
-3237,Carousel,0,Monday,2,,,,0.0,0,27,0
-3237,Carousel,0,Monday,3,,,,0.0,0,35,0
+3237,Carousel,0,Monday,2,,,,0.0,0,19,0
+3237,Carousel,0,Monday,3,,,,0.0,0,31,0
 3237,Carousel,0,Monday,4,,,,0.0,0,68,0
 3237,Carousel,0,Monday,5,,,,0.0,0,17,0
 3237,Carousel,0,Monday,6,,,,0.0,0,7,0
+3237,Carousel,0,Monday,7,,,,0.0,0,5,0
+3237,Carousel,0,Monday,8,,,,0.0,0,7,0
 3237,Carousel,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3237,Carousel,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3237,Carousel,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3237,Carousel,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3237,Carousel,0,Monday,15,,,,0.0,0,30,0
+3237,Carousel,0,Monday,16,,,,0.0,0,10,0
 3237,Carousel,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3237,Carousel,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3237,Carousel,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3237,Carousel,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3237,Carousel,0,Monday,21,,,,0.0,0,30,0
-3237,Carousel,0,Monday,22,,,,0.0,0,53,0
+3237,Carousel,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3237,Carousel,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3237,Carousel,0,Monday,21,,,,0.0,0,28,0
+3237,Carousel,0,Monday,22,,,,0.0,0,43,0
 3237,Carousel,0,Monday,23,,,,0.0,0,22,0
 3237,Carousel,1,Tuesday,0,,,,0.0,0,15,0
 3237,Carousel,1,Tuesday,1,,,,0.0,0,14,0
@@ -2003,19 +2031,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3237,Carousel,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3237,Carousel,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3237,Carousel,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3237,Carousel,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3237,Carousel,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3237,Carousel,6,Sunday,17,0.0,0.0,0,98.3,57,58,9
 3237,Carousel,6,Sunday,18,0.0,0.0,0,96.1,49,51,9
 3237,Carousel,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3237,Carousel,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3237,Carousel,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3237,Carousel,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3237,Carousel,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3237,Carousel,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3237,Carousel,6,Sunday,23,,,,0.0,0,12,0
 17767,Curse of Blackbeard's Bounty,0,Monday,2,,,,0.0,0,10,0
 17767,Curse of Blackbeard's Bounty,0,Monday,3,,,,0.0,0,27,0
 17767,Curse of Blackbeard's Bounty,0,Monday,4,,,,0.0,0,57,0
 17767,Curse of Blackbeard's Bounty,0,Monday,5,,,,0.0,0,17,0
 17767,Curse of Blackbeard's Bounty,0,Monday,6,,,,0.0,0,7,0
+17767,Curse of Blackbeard's Bounty,0,Monday,7,,,,0.0,0,5,0
+17767,Curse of Blackbeard's Bounty,0,Monday,8,,,,0.0,0,7,0
 17767,Curse of Blackbeard's Bounty,0,Monday,14,,,,0.0,0,11,0
 17767,Curse of Blackbeard's Bounty,0,Monday,15,,,,0.0,0,27,0
 17767,Curse of Blackbeard's Bounty,0,Monday,16,,,,0.0,0,10,0
@@ -2126,29 +2156,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17767,Curse of Blackbeard's Bounty,6,Sunday,13,,,,0.0,0,60,0
 17767,Curse of Blackbeard's Bounty,6,Sunday,14,,,,0.0,0,33,0
 17767,Curse of Blackbeard's Bounty,6,Sunday,15,,,,0.0,0,40,0
-17767,Curse of Blackbeard's Bounty,6,Sunday,16,,,,0.0,0,24,0
+17767,Curse of Blackbeard's Bounty,6,Sunday,16,,,,0.0,0,36,0
 17767,Curse of Blackbeard's Bounty,6,Sunday,17,,,,0.0,0,50,0
 17767,Curse of Blackbeard's Bounty,6,Sunday,18,0.0,0.0,0,22.9,8,35,1
 17767,Curse of Blackbeard's Bounty,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17767,Curse of Blackbeard's Bounty,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17767,Curse of Blackbeard's Bounty,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17767,Curse of Blackbeard's Bounty,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17767,Curse of Blackbeard's Bounty,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17767,Curse of Blackbeard's Bounty,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17767,Curse of Blackbeard's Bounty,6,Sunday,23,,,,0.0,0,8,0
-3240,Daffy Duck Hot Air Balloons,0,Monday,2,,,,0.0,0,27,0
-3240,Daffy Duck Hot Air Balloons,0,Monday,3,,,,0.0,0,35,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,2,,,,0.0,0,19,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,3,,,,0.0,0,31,0
 3240,Daffy Duck Hot Air Balloons,0,Monday,4,,,,0.0,0,68,0
 3240,Daffy Duck Hot Air Balloons,0,Monday,5,,,,0.0,0,17,0
 3240,Daffy Duck Hot Air Balloons,0,Monday,6,,,,0.0,0,7,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,7,,,,0.0,0,5,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,8,,,,0.0,0,7,0
 3240,Daffy Duck Hot Air Balloons,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3240,Daffy Duck Hot Air Balloons,0,Monday,14,0.0,0.0,0,25.8,8,31,1
-3240,Daffy Duck Hot Air Balloons,0,Monday,15,,,,0.0,0,39,0
-3240,Daffy Duck Hot Air Balloons,0,Monday,16,,,,0.0,0,13,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,15,,,,0.0,0,30,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,16,,,,0.0,0,10,0
 3240,Daffy Duck Hot Air Balloons,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3240,Daffy Duck Hot Air Balloons,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3240,Daffy Duck Hot Air Balloons,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3240,Daffy Duck Hot Air Balloons,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3240,Daffy Duck Hot Air Balloons,0,Monday,21,,,,0.0,0,30,0
-3240,Daffy Duck Hot Air Balloons,0,Monday,22,,,,0.0,0,53,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3240,Daffy Duck Hot Air Balloons,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3240,Daffy Duck Hot Air Balloons,0,Monday,21,,,,0.0,0,28,0
+3240,Daffy Duck Hot Air Balloons,0,Monday,22,,,,0.0,0,43,0
 3240,Daffy Duck Hot Air Balloons,0,Monday,23,,,,0.0,0,22,0
 3240,Daffy Duck Hot Air Balloons,1,Tuesday,0,,,,0.0,0,15,0
 3240,Daffy Duck Hot Air Balloons,1,Tuesday,1,,,,0.0,0,14,0
@@ -2257,19 +2289,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3240,Daffy Duck Hot Air Balloons,6,Sunday,13,0.0,0.0,0,70.0,49,70,7
 3240,Daffy Duck Hot Air Balloons,6,Sunday,14,0.0,0.0,0,41.9,18,43,4
 3240,Daffy Duck Hot Air Balloons,6,Sunday,15,0.0,0.0,0,74.5,41,55,5
-3240,Daffy Duck Hot Air Balloons,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3240,Daffy Duck Hot Air Balloons,6,Sunday,16,0.0,0.0,0,73.3,33,45,6
 3240,Daffy Duck Hot Air Balloons,6,Sunday,17,0.0,0.0,0,63.8,37,58,7
 3240,Daffy Duck Hot Air Balloons,6,Sunday,18,0.0,0.0,0,33.3,17,51,5
 3240,Daffy Duck Hot Air Balloons,6,Sunday,19,0.0,0.0,0,41.2,21,51,3
 3240,Daffy Duck Hot Air Balloons,6,Sunday,20,0.0,0.0,0,12.7,8,63,3
-3240,Daffy Duck Hot Air Balloons,6,Sunday,21,0.0,0.0,0,30.4,14,46,2
-3240,Daffy Duck Hot Air Balloons,6,Sunday,22,0.0,0.0,0,4.9,3,61,2
+3240,Daffy Duck Hot Air Balloons,6,Sunday,21,0.0,0.0,0,28.6,14,49,2
+3240,Daffy Duck Hot Air Balloons,6,Sunday,22,0.0,0.0,0,4.3,3,70,2
 3240,Daffy Duck Hot Air Balloons,6,Sunday,23,,,,0.0,0,12,0
 17768,Deadwood Cabin,0,Monday,2,,,,0.0,0,10,0
 17768,Deadwood Cabin,0,Monday,3,,,,0.0,0,27,0
 17768,Deadwood Cabin,0,Monday,4,,,,0.0,0,57,0
 17768,Deadwood Cabin,0,Monday,5,,,,0.0,0,17,0
 17768,Deadwood Cabin,0,Monday,6,,,,0.0,0,7,0
+17768,Deadwood Cabin,0,Monday,7,,,,0.0,0,5,0
+17768,Deadwood Cabin,0,Monday,8,,,,0.0,0,7,0
 17768,Deadwood Cabin,0,Monday,14,,,,0.0,0,11,0
 17768,Deadwood Cabin,0,Monday,15,,,,0.0,0,27,0
 17768,Deadwood Cabin,0,Monday,16,,,,0.0,0,10,0
@@ -2380,29 +2414,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17768,Deadwood Cabin,6,Sunday,13,,,,0.0,0,60,0
 17768,Deadwood Cabin,6,Sunday,14,,,,0.0,0,33,0
 17768,Deadwood Cabin,6,Sunday,15,,,,0.0,0,40,0
-17768,Deadwood Cabin,6,Sunday,16,,,,0.0,0,24,0
+17768,Deadwood Cabin,6,Sunday,16,,,,0.0,0,36,0
 17768,Deadwood Cabin,6,Sunday,17,,,,0.0,0,50,0
 17768,Deadwood Cabin,6,Sunday,18,0.0,0.0,0,22.9,8,35,1
 17768,Deadwood Cabin,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17768,Deadwood Cabin,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17768,Deadwood Cabin,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17768,Deadwood Cabin,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17768,Deadwood Cabin,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17768,Deadwood Cabin,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17768,Deadwood Cabin,6,Sunday,23,,,,0.0,0,8,0
-3243,El Toro,0,Monday,2,,,,0.0,0,27,0
-3243,El Toro,0,Monday,3,,,,0.0,0,35,0
+3243,El Toro,0,Monday,2,,,,0.0,0,19,0
+3243,El Toro,0,Monday,3,,,,0.0,0,31,0
 3243,El Toro,0,Monday,4,,,,0.0,0,68,0
 3243,El Toro,0,Monday,5,,,,0.0,0,17,0
 3243,El Toro,0,Monday,6,,,,0.0,0,7,0
+3243,El Toro,0,Monday,7,,,,0.0,0,5,0
+3243,El Toro,0,Monday,8,,,,0.0,0,7,0
 3243,El Toro,0,Monday,13,60.0,60.0,60,100.0,1,1,1
 3243,El Toro,0,Monday,14,57.3,60.0,60,35.5,11,31,1
-3243,El Toro,0,Monday,15,,,,0.0,0,39,0
-3243,El Toro,0,Monday,16,,,,0.0,0,13,0
+3243,El Toro,0,Monday,15,,,,0.0,0,30,0
+3243,El Toro,0,Monday,16,,,,0.0,0,10,0
 3243,El Toro,0,Monday,17,45.0,45.0,45,26.3,10,38,1
 3243,El Toro,0,Monday,18,45.0,45.0,45,3.9,2,51,1
-3243,El Toro,0,Monday,19,20.0,20.0,20,12.5,5,40,1
-3243,El Toro,0,Monday,20,20.0,20.0,20,7.7,3,39,1
-3243,El Toro,0,Monday,21,,,,0.0,0,30,0
-3243,El Toro,0,Monday,22,,,,0.0,0,53,0
+3243,El Toro,0,Monday,19,20.0,20.0,20,16.1,5,31,1
+3243,El Toro,0,Monday,20,20.0,20.0,20,8.3,3,36,1
+3243,El Toro,0,Monday,21,,,,0.0,0,28,0
+3243,El Toro,0,Monday,22,,,,0.0,0,43,0
 3243,El Toro,0,Monday,23,,,,0.0,0,22,0
 3243,El Toro,1,Tuesday,0,,,,0.0,0,15,0
 3243,El Toro,1,Tuesday,1,,,,0.0,0,14,0
@@ -2511,29 +2547,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3243,El Toro,6,Sunday,13,7.9,20.0,45,60.0,42,70,7
 3243,El Toro,6,Sunday,14,29.4,45.0,45,41.9,18,43,4
 3243,El Toro,6,Sunday,15,23.2,60.0,60,74.5,41,55,5
-3243,El Toro,6,Sunday,16,20.0,60.0,60,90.9,30,33,6
+3243,El Toro,6,Sunday,16,20.0,60.0,60,66.7,30,45,6
 3243,El Toro,6,Sunday,17,17.6,60.0,90,75.9,44,58,9
 3243,El Toro,6,Sunday,18,29.4,75.0,90,64.7,33,51,7
 3243,El Toro,6,Sunday,19,29.0,60.0,80,82.4,42,51,7
 3243,El Toro,6,Sunday,20,31.0,80.0,80,55.6,35,63,9
-3243,El Toro,6,Sunday,21,24.2,45.0,60,65.2,30,46,5
-3243,El Toro,6,Sunday,22,20.0,45.0,45,9.8,6,61,3
+3243,El Toro,6,Sunday,21,24.2,45.0,60,61.2,30,49,5
+3243,El Toro,6,Sunday,22,20.0,45.0,45,8.6,6,70,3
 3243,El Toro,6,Sunday,23,,,,0.0,0,12,0
-3244,Enchanted Teacups,0,Monday,2,,,,0.0,0,27,0
-3244,Enchanted Teacups,0,Monday,3,,,,0.0,0,35,0
+3244,Enchanted Teacups,0,Monday,2,,,,0.0,0,19,0
+3244,Enchanted Teacups,0,Monday,3,,,,0.0,0,31,0
 3244,Enchanted Teacups,0,Monday,4,,,,0.0,0,68,0
 3244,Enchanted Teacups,0,Monday,5,,,,0.0,0,17,0
 3244,Enchanted Teacups,0,Monday,6,,,,0.0,0,7,0
+3244,Enchanted Teacups,0,Monday,7,,,,0.0,0,5,0
+3244,Enchanted Teacups,0,Monday,8,,,,0.0,0,7,0
 3244,Enchanted Teacups,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3244,Enchanted Teacups,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3244,Enchanted Teacups,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3244,Enchanted Teacups,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3244,Enchanted Teacups,0,Monday,15,,,,0.0,0,30,0
+3244,Enchanted Teacups,0,Monday,16,,,,0.0,0,10,0
 3244,Enchanted Teacups,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3244,Enchanted Teacups,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3244,Enchanted Teacups,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3244,Enchanted Teacups,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3244,Enchanted Teacups,0,Monday,21,,,,0.0,0,30,0
-3244,Enchanted Teacups,0,Monday,22,,,,0.0,0,53,0
+3244,Enchanted Teacups,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3244,Enchanted Teacups,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3244,Enchanted Teacups,0,Monday,21,,,,0.0,0,28,0
+3244,Enchanted Teacups,0,Monday,22,,,,0.0,0,43,0
 3244,Enchanted Teacups,0,Monday,23,,,,0.0,0,22,0
 3244,Enchanted Teacups,1,Tuesday,0,,,,0.0,0,15,0
 3244,Enchanted Teacups,1,Tuesday,1,,,,0.0,0,14,0
@@ -2642,19 +2680,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3244,Enchanted Teacups,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3244,Enchanted Teacups,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3244,Enchanted Teacups,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3244,Enchanted Teacups,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3244,Enchanted Teacups,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3244,Enchanted Teacups,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3244,Enchanted Teacups,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3244,Enchanted Teacups,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3244,Enchanted Teacups,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3244,Enchanted Teacups,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3244,Enchanted Teacups,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3244,Enchanted Teacups,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3244,Enchanted Teacups,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3244,Enchanted Teacups,6,Sunday,23,,,,0.0,0,12,0
 17769,Exile Canyon,0,Monday,2,,,,0.0,0,10,0
 17769,Exile Canyon,0,Monday,3,,,,0.0,0,27,0
 17769,Exile Canyon,0,Monday,4,,,,0.0,0,57,0
 17769,Exile Canyon,0,Monday,5,,,,0.0,0,17,0
 17769,Exile Canyon,0,Monday,6,,,,0.0,0,7,0
+17769,Exile Canyon,0,Monday,7,,,,0.0,0,5,0
+17769,Exile Canyon,0,Monday,8,,,,0.0,0,7,0
 17769,Exile Canyon,0,Monday,14,,,,0.0,0,11,0
 17769,Exile Canyon,0,Monday,15,,,,0.0,0,27,0
 17769,Exile Canyon,0,Monday,16,,,,0.0,0,10,0
@@ -2765,29 +2805,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17769,Exile Canyon,6,Sunday,13,,,,0.0,0,60,0
 17769,Exile Canyon,6,Sunday,14,,,,0.0,0,33,0
 17769,Exile Canyon,6,Sunday,15,,,,0.0,0,40,0
-17769,Exile Canyon,6,Sunday,16,,,,0.0,0,24,0
+17769,Exile Canyon,6,Sunday,16,,,,0.0,0,36,0
 17769,Exile Canyon,6,Sunday,17,,,,0.0,0,50,0
 17769,Exile Canyon,6,Sunday,18,0.0,0.0,0,22.9,8,35,1
 17769,Exile Canyon,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17769,Exile Canyon,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17769,Exile Canyon,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17769,Exile Canyon,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17769,Exile Canyon,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17769,Exile Canyon,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17769,Exile Canyon,6,Sunday,23,,,,0.0,0,8,0
-3245,Fender Benders,0,Monday,2,,,,0.0,0,27,0
-3245,Fender Benders,0,Monday,3,,,,0.0,0,35,0
+3245,Fender Benders,0,Monday,2,,,,0.0,0,19,0
+3245,Fender Benders,0,Monday,3,,,,0.0,0,31,0
 3245,Fender Benders,0,Monday,4,,,,0.0,0,68,0
 3245,Fender Benders,0,Monday,5,,,,0.0,0,17,0
 3245,Fender Benders,0,Monday,6,,,,0.0,0,7,0
+3245,Fender Benders,0,Monday,7,,,,0.0,0,5,0
+3245,Fender Benders,0,Monday,8,,,,0.0,0,7,0
 3245,Fender Benders,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3245,Fender Benders,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3245,Fender Benders,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3245,Fender Benders,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3245,Fender Benders,0,Monday,15,,,,0.0,0,30,0
+3245,Fender Benders,0,Monday,16,,,,0.0,0,10,0
 3245,Fender Benders,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3245,Fender Benders,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3245,Fender Benders,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3245,Fender Benders,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3245,Fender Benders,0,Monday,21,,,,0.0,0,30,0
-3245,Fender Benders,0,Monday,22,,,,0.0,0,53,0
+3245,Fender Benders,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3245,Fender Benders,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3245,Fender Benders,0,Monday,21,,,,0.0,0,28,0
+3245,Fender Benders,0,Monday,22,,,,0.0,0,43,0
 3245,Fender Benders,0,Monday,23,,,,0.0,0,22,0
 3245,Fender Benders,1,Tuesday,0,,,,0.0,0,15,0
 3245,Fender Benders,1,Tuesday,1,,,,0.0,0,14,0
@@ -2896,19 +2938,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3245,Fender Benders,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3245,Fender Benders,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3245,Fender Benders,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3245,Fender Benders,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3245,Fender Benders,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3245,Fender Benders,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3245,Fender Benders,6,Sunday,18,0.0,0.0,0,92.2,47,51,9
 3245,Fender Benders,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3245,Fender Benders,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3245,Fender Benders,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3245,Fender Benders,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3245,Fender Benders,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3245,Fender Benders,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3245,Fender Benders,6,Sunday,23,,,,0.0,0,12,0
 17770,Final Destination,0,Monday,2,,,,0.0,0,10,0
 17770,Final Destination,0,Monday,3,,,,0.0,0,27,0
 17770,Final Destination,0,Monday,4,,,,0.0,0,57,0
 17770,Final Destination,0,Monday,5,,,,0.0,0,17,0
 17770,Final Destination,0,Monday,6,,,,0.0,0,7,0
+17770,Final Destination,0,Monday,7,,,,0.0,0,5,0
+17770,Final Destination,0,Monday,8,,,,0.0,0,7,0
 17770,Final Destination,0,Monday,14,,,,0.0,0,11,0
 17770,Final Destination,0,Monday,15,,,,0.0,0,27,0
 17770,Final Destination,0,Monday,16,,,,0.0,0,10,0
@@ -3019,29 +3063,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17770,Final Destination,6,Sunday,13,,,,0.0,0,60,0
 17770,Final Destination,6,Sunday,14,,,,0.0,0,33,0
 17770,Final Destination,6,Sunday,15,,,,0.0,0,40,0
-17770,Final Destination,6,Sunday,16,,,,0.0,0,24,0
+17770,Final Destination,6,Sunday,16,,,,0.0,0,36,0
 17770,Final Destination,6,Sunday,17,,,,0.0,0,50,0
 17770,Final Destination,6,Sunday,18,0.0,0.0,0,40.0,14,35,2
 17770,Final Destination,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17770,Final Destination,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17770,Final Destination,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17770,Final Destination,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17770,Final Destination,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17770,Final Destination,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17770,Final Destination,6,Sunday,23,,,,0.0,0,8,0
-17426,Flying Scooters,0,Monday,2,,,,0.0,0,27,0
-17426,Flying Scooters,0,Monday,3,,,,0.0,0,35,0
+17426,Flying Scooters,0,Monday,2,,,,0.0,0,19,0
+17426,Flying Scooters,0,Monday,3,,,,0.0,0,31,0
 17426,Flying Scooters,0,Monday,4,,,,0.0,0,68,0
 17426,Flying Scooters,0,Monday,5,,,,0.0,0,17,0
 17426,Flying Scooters,0,Monday,6,,,,0.0,0,7,0
+17426,Flying Scooters,0,Monday,7,,,,0.0,0,5,0
+17426,Flying Scooters,0,Monday,8,,,,0.0,0,7,0
 17426,Flying Scooters,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 17426,Flying Scooters,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-17426,Flying Scooters,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-17426,Flying Scooters,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+17426,Flying Scooters,0,Monday,15,,,,0.0,0,30,0
+17426,Flying Scooters,0,Monday,16,,,,0.0,0,10,0
 17426,Flying Scooters,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 17426,Flying Scooters,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-17426,Flying Scooters,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-17426,Flying Scooters,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-17426,Flying Scooters,0,Monday,21,,,,0.0,0,30,0
-17426,Flying Scooters,0,Monday,22,,,,0.0,0,53,0
+17426,Flying Scooters,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+17426,Flying Scooters,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+17426,Flying Scooters,0,Monday,21,,,,0.0,0,28,0
+17426,Flying Scooters,0,Monday,22,,,,0.0,0,43,0
 17426,Flying Scooters,0,Monday,23,,,,0.0,0,22,0
 17426,Flying Scooters,1,Tuesday,0,,,,0.0,0,15,0
 17426,Flying Scooters,1,Tuesday,1,,,,0.0,0,14,0
@@ -3150,29 +3196,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17426,Flying Scooters,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 17426,Flying Scooters,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 17426,Flying Scooters,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-17426,Flying Scooters,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+17426,Flying Scooters,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 17426,Flying Scooters,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 17426,Flying Scooters,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 17426,Flying Scooters,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 17426,Flying Scooters,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-17426,Flying Scooters,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-17426,Flying Scooters,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+17426,Flying Scooters,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+17426,Flying Scooters,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 17426,Flying Scooters,6,Sunday,23,,,,0.0,0,12,0
-15604,Giant Wheel,0,Monday,2,,,,0.0,0,27,0
-15604,Giant Wheel,0,Monday,3,,,,0.0,0,35,0
+15604,Giant Wheel,0,Monday,2,,,,0.0,0,19,0
+15604,Giant Wheel,0,Monday,3,,,,0.0,0,31,0
 15604,Giant Wheel,0,Monday,4,,,,0.0,0,68,0
 15604,Giant Wheel,0,Monday,5,,,,0.0,0,17,0
 15604,Giant Wheel,0,Monday,6,,,,0.0,0,7,0
+15604,Giant Wheel,0,Monday,7,,,,0.0,0,5,0
+15604,Giant Wheel,0,Monday,8,,,,0.0,0,7,0
 15604,Giant Wheel,0,Monday,13,20.0,20.0,20,100.0,1,1,1
 15604,Giant Wheel,0,Monday,14,20.0,20.0,20,35.5,11,31,1
-15604,Giant Wheel,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-15604,Giant Wheel,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+15604,Giant Wheel,0,Monday,15,,,,0.0,0,30,0
+15604,Giant Wheel,0,Monday,16,,,,0.0,0,10,0
 15604,Giant Wheel,0,Monday,17,20.0,20.0,20,26.3,10,38,1
 15604,Giant Wheel,0,Monday,18,20.0,20.0,20,3.9,2,51,1
-15604,Giant Wheel,0,Monday,19,7.1,20.0,20,35.0,14,40,2
-15604,Giant Wheel,0,Monday,20,12.0,20.0,20,12.8,5,39,2
-15604,Giant Wheel,0,Monday,21,,,,0.0,0,30,0
-15604,Giant Wheel,0,Monday,22,,,,0.0,0,53,0
+15604,Giant Wheel,0,Monday,19,20.0,20.0,20,16.1,5,31,1
+15604,Giant Wheel,0,Monday,20,20.0,20.0,20,8.3,3,36,1
+15604,Giant Wheel,0,Monday,21,,,,0.0,0,28,0
+15604,Giant Wheel,0,Monday,22,,,,0.0,0,43,0
 15604,Giant Wheel,0,Monday,23,,,,0.0,0,22,0
 15604,Giant Wheel,1,Tuesday,0,,,,0.0,0,15,0
 15604,Giant Wheel,1,Tuesday,1,,,,0.0,0,14,0
@@ -3281,29 +3329,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 15604,Giant Wheel,6,Sunday,13,0.0,0.0,0,31.4,22,70,4
 15604,Giant Wheel,6,Sunday,14,4.8,10.0,10,48.8,21,43,3
 15604,Giant Wheel,6,Sunday,15,1.0,10.0,10,70.9,39,55,5
-15604,Giant Wheel,6,Sunday,16,18.2,40.0,40,33.3,11,33,3
+15604,Giant Wheel,6,Sunday,16,8.7,40.0,40,51.1,23,45,4
 15604,Giant Wheel,6,Sunday,17,3.8,0.0,40,36.2,21,58,4
 15604,Giant Wheel,6,Sunday,18,11.8,40.0,40,66.7,34,51,5
 15604,Giant Wheel,6,Sunday,19,17.8,40.0,40,35.3,18,51,5
 15604,Giant Wheel,6,Sunday,20,10.0,40.0,40,25.4,16,63,4
-15604,Giant Wheel,6,Sunday,21,40.0,40.0,40,23.9,11,46,1
-15604,Giant Wheel,6,Sunday,22,40.0,40.0,40,1.6,1,61,1
+15604,Giant Wheel,6,Sunday,21,40.0,40.0,40,22.4,11,49,1
+15604,Giant Wheel,6,Sunday,22,40.0,40.0,40,1.4,1,70,1
 15604,Giant Wheel,6,Sunday,23,,,,0.0,0,12,0
-3236,HARLEY QUINN™ Crazy Train,0,Monday,2,,,,0.0,0,27,0
-3236,HARLEY QUINN™ Crazy Train,0,Monday,3,,,,0.0,0,35,0
+3236,HARLEY QUINN™ Crazy Train,0,Monday,2,,,,0.0,0,19,0
+3236,HARLEY QUINN™ Crazy Train,0,Monday,3,,,,0.0,0,31,0
 3236,HARLEY QUINN™ Crazy Train,0,Monday,4,,,,0.0,0,68,0
 3236,HARLEY QUINN™ Crazy Train,0,Monday,5,,,,0.0,0,17,0
 3236,HARLEY QUINN™ Crazy Train,0,Monday,6,,,,0.0,0,7,0
+3236,HARLEY QUINN™ Crazy Train,0,Monday,7,,,,0.0,0,5,0
+3236,HARLEY QUINN™ Crazy Train,0,Monday,8,,,,0.0,0,7,0
 3236,HARLEY QUINN™ Crazy Train,0,Monday,13,30.0,30.0,30,100.0,1,1,1
 3236,HARLEY QUINN™ Crazy Train,0,Monday,14,30.0,30.0,30,35.5,11,31,1
-3236,HARLEY QUINN™ Crazy Train,0,Monday,15,15.0,15.0,15,23.1,9,39,1
-3236,HARLEY QUINN™ Crazy Train,0,Monday,16,15.0,15.0,15,23.1,3,13,1
+3236,HARLEY QUINN™ Crazy Train,0,Monday,15,,,,0.0,0,30,0
+3236,HARLEY QUINN™ Crazy Train,0,Monday,16,,,,0.0,0,10,0
 3236,HARLEY QUINN™ Crazy Train,0,Monday,17,31.2,35.0,35,34.2,13,38,2
 3236,HARLEY QUINN™ Crazy Train,0,Monday,18,33.6,35.0,35,13.7,7,51,2
-3236,HARLEY QUINN™ Crazy Train,0,Monday,19,8.6,15.0,15,35.0,14,40,2
-3236,HARLEY QUINN™ Crazy Train,0,Monday,20,11.0,15.0,15,12.8,5,39,2
-3236,HARLEY QUINN™ Crazy Train,0,Monday,21,,,,0.0,0,30,0
-3236,HARLEY QUINN™ Crazy Train,0,Monday,22,,,,0.0,0,53,0
+3236,HARLEY QUINN™ Crazy Train,0,Monday,19,15.0,15.0,15,16.1,5,31,1
+3236,HARLEY QUINN™ Crazy Train,0,Monday,20,15.0,15.0,15,8.3,3,36,1
+3236,HARLEY QUINN™ Crazy Train,0,Monday,21,,,,0.0,0,28,0
+3236,HARLEY QUINN™ Crazy Train,0,Monday,22,,,,0.0,0,43,0
 3236,HARLEY QUINN™ Crazy Train,0,Monday,23,,,,0.0,0,22,0
 3236,HARLEY QUINN™ Crazy Train,1,Tuesday,0,,,,0.0,0,15,0
 3236,HARLEY QUINN™ Crazy Train,1,Tuesday,1,,,,0.0,0,14,0
@@ -3412,29 +3462,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,13,2.3,10.0,20,81.4,57,70,8
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,14,9.3,20.0,20,65.1,28,43,5
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,15,3.5,10.0,50,100.0,55,55,7
-3236,HARLEY QUINN™ Crazy Train,6,Sunday,16,16.1,50.0,50,100.0,33,33,6
+3236,HARLEY QUINN™ Crazy Train,6,Sunday,16,14.7,50.0,50,95.6,43,45,7
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,17,15.2,45.0,50,94.8,55,58,10
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,18,19.6,50.0,50,92.2,47,51,9
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,19,13.7,50.0,50,90.2,46,51,9
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,20,12.6,30.0,50,69.8,44,63,10
-3236,HARLEY QUINN™ Crazy Train,6,Sunday,21,16.9,50.0,50,69.6,32,46,5
-3236,HARLEY QUINN™ Crazy Train,6,Sunday,22,10.8,50.0,50,9.8,6,61,3
+3236,HARLEY QUINN™ Crazy Train,6,Sunday,21,16.9,50.0,50,65.3,32,49,5
+3236,HARLEY QUINN™ Crazy Train,6,Sunday,22,10.8,50.0,50,8.6,6,70,3
 3236,HARLEY QUINN™ Crazy Train,6,Sunday,23,,,,0.0,0,12,0
-3249,Houdini’s Great Escape,0,Monday,2,,,,0.0,0,27,0
-3249,Houdini’s Great Escape,0,Monday,3,,,,0.0,0,35,0
+3249,Houdini’s Great Escape,0,Monday,2,,,,0.0,0,19,0
+3249,Houdini’s Great Escape,0,Monday,3,,,,0.0,0,31,0
 3249,Houdini’s Great Escape,0,Monday,4,,,,0.0,0,68,0
 3249,Houdini’s Great Escape,0,Monday,5,,,,0.0,0,17,0
 3249,Houdini’s Great Escape,0,Monday,6,,,,0.0,0,7,0
+3249,Houdini’s Great Escape,0,Monday,7,,,,0.0,0,5,0
+3249,Houdini’s Great Escape,0,Monday,8,,,,0.0,0,7,0
 3249,Houdini’s Great Escape,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3249,Houdini’s Great Escape,0,Monday,14,12.3,15.0,15,35.5,11,31,1
-3249,Houdini’s Great Escape,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3249,Houdini’s Great Escape,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3249,Houdini’s Great Escape,0,Monday,15,,,,0.0,0,30,0
+3249,Houdini’s Great Escape,0,Monday,16,,,,0.0,0,10,0
 3249,Houdini’s Great Escape,0,Monday,17,8.8,15.0,15,44.7,17,38,2
 3249,Houdini’s Great Escape,0,Monday,18,4.3,15.0,15,13.7,7,51,2
-3249,Houdini’s Great Escape,0,Monday,19,5.4,15.0,15,35.0,14,40,2
-3249,Houdini’s Great Escape,0,Monday,20,9.0,15.0,15,12.8,5,39,2
-3249,Houdini’s Great Escape,0,Monday,21,,,,0.0,0,30,0
-3249,Houdini’s Great Escape,0,Monday,22,,,,0.0,0,53,0
+3249,Houdini’s Great Escape,0,Monday,19,15.0,15.0,15,16.1,5,31,1
+3249,Houdini’s Great Escape,0,Monday,20,15.0,15.0,15,8.3,3,36,1
+3249,Houdini’s Great Escape,0,Monday,21,,,,0.0,0,28,0
+3249,Houdini’s Great Escape,0,Monday,22,,,,0.0,0,43,0
 3249,Houdini’s Great Escape,0,Monday,23,,,,0.0,0,22,0
 3249,Houdini’s Great Escape,1,Tuesday,0,,,,0.0,0,15,0
 3249,Houdini’s Great Escape,1,Tuesday,1,,,,0.0,0,14,0
@@ -3543,29 +3595,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3249,Houdini’s Great Escape,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3249,Houdini’s Great Escape,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3249,Houdini’s Great Escape,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3249,Houdini’s Great Escape,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3249,Houdini’s Great Escape,6,Sunday,16,0.0,0.0,0,73.3,33,45,6
 3249,Houdini’s Great Escape,6,Sunday,17,8.9,20.0,40,100.0,58,58,10
 3249,Houdini’s Great Escape,6,Sunday,18,11.0,25.0,40,100.0,51,51,9
 3249,Houdini’s Great Escape,6,Sunday,19,11.2,25.0,45,94.1,48,51,9
 3249,Houdini’s Great Escape,6,Sunday,20,13.1,45.0,45,69.8,44,63,10
-3249,Houdini’s Great Escape,6,Sunday,21,8.7,20.0,20,73.9,34,46,5
-3249,Houdini’s Great Escape,6,Sunday,22,10.8,20.0,20,9.8,6,61,3
+3249,Houdini’s Great Escape,6,Sunday,21,8.7,20.0,20,69.4,34,49,5
+3249,Houdini’s Great Escape,6,Sunday,22,10.8,20.0,20,8.6,6,70,3
 3249,Houdini’s Great Escape,6,Sunday,23,,,,0.0,0,12,0
-17427,Hypno Twister,0,Monday,2,,,,0.0,0,27,0
-17427,Hypno Twister,0,Monday,3,,,,0.0,0,35,0
+17427,Hypno Twister,0,Monday,2,,,,0.0,0,19,0
+17427,Hypno Twister,0,Monday,3,,,,0.0,0,31,0
 17427,Hypno Twister,0,Monday,4,,,,0.0,0,68,0
 17427,Hypno Twister,0,Monday,5,,,,0.0,0,17,0
 17427,Hypno Twister,0,Monday,6,,,,0.0,0,7,0
+17427,Hypno Twister,0,Monday,7,,,,0.0,0,5,0
+17427,Hypno Twister,0,Monday,8,,,,0.0,0,7,0
 17427,Hypno Twister,0,Monday,13,30.0,30.0,30,100.0,1,1,1
 17427,Hypno Twister,0,Monday,14,30.0,30.0,30,29.0,9,31,1
-17427,Hypno Twister,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-17427,Hypno Twister,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+17427,Hypno Twister,0,Monday,15,,,,0.0,0,30,0
+17427,Hypno Twister,0,Monday,16,,,,0.0,0,10,0
 17427,Hypno Twister,0,Monday,17,26.8,45.0,45,44.7,17,38,2
 17427,Hypno Twister,0,Monday,18,16.4,45.0,45,13.7,7,51,2
-17427,Hypno Twister,0,Monday,19,13.9,45.0,45,35.0,14,40,2
-17427,Hypno Twister,0,Monday,20,9.0,15.0,15,12.8,5,39,2
-17427,Hypno Twister,0,Monday,21,,,,0.0,0,30,0
-17427,Hypno Twister,0,Monday,22,,,,0.0,0,53,0
+17427,Hypno Twister,0,Monday,19,39.0,45.0,45,16.1,5,31,1
+17427,Hypno Twister,0,Monday,20,15.0,15.0,15,8.3,3,36,1
+17427,Hypno Twister,0,Monday,21,,,,0.0,0,28,0
+17427,Hypno Twister,0,Monday,22,,,,0.0,0,43,0
 17427,Hypno Twister,0,Monday,23,,,,0.0,0,22,0
 17427,Hypno Twister,1,Tuesday,0,,,,0.0,0,15,0
 17427,Hypno Twister,1,Tuesday,1,,,,0.0,0,14,0
@@ -3674,19 +3728,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17427,Hypno Twister,6,Sunday,13,0.0,0.0,0,82.9,58,70,7
 17427,Hypno Twister,6,Sunday,14,0.0,0.0,0,58.1,25,43,6
 17427,Hypno Twister,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-17427,Hypno Twister,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+17427,Hypno Twister,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 17427,Hypno Twister,6,Sunday,17,6.1,15.0,45,100.0,58,58,10
 17427,Hypno Twister,6,Sunday,18,13.1,45.0,45,86.3,44,51,9
 17427,Hypno Twister,6,Sunday,19,13.1,45.0,45,92.2,47,51,9
 17427,Hypno Twister,6,Sunday,20,13.5,45.0,45,61.9,39,63,9
-17427,Hypno Twister,6,Sunday,21,18.8,45.0,45,69.6,32,46,5
-17427,Hypno Twister,6,Sunday,22,15.0,45.0,45,9.8,6,61,3
+17427,Hypno Twister,6,Sunday,21,18.8,45.0,45,65.3,32,49,5
+17427,Hypno Twister,6,Sunday,22,15.0,45.0,45,8.6,6,70,3
 17427,Hypno Twister,6,Sunday,23,,,,0.0,0,12,0
 17771,JASON: Blood Reign,0,Monday,2,,,,0.0,0,10,0
 17771,JASON: Blood Reign,0,Monday,3,,,,0.0,0,27,0
 17771,JASON: Blood Reign,0,Monday,4,,,,0.0,0,57,0
 17771,JASON: Blood Reign,0,Monday,5,,,,0.0,0,17,0
 17771,JASON: Blood Reign,0,Monday,6,,,,0.0,0,7,0
+17771,JASON: Blood Reign,0,Monday,7,,,,0.0,0,5,0
+17771,JASON: Blood Reign,0,Monday,8,,,,0.0,0,7,0
 17771,JASON: Blood Reign,0,Monday,14,,,,0.0,0,11,0
 17771,JASON: Blood Reign,0,Monday,15,,,,0.0,0,27,0
 17771,JASON: Blood Reign,0,Monday,16,,,,0.0,0,10,0
@@ -3797,29 +3853,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17771,JASON: Blood Reign,6,Sunday,13,,,,0.0,0,60,0
 17771,JASON: Blood Reign,6,Sunday,14,,,,0.0,0,33,0
 17771,JASON: Blood Reign,6,Sunday,15,,,,0.0,0,40,0
-17771,JASON: Blood Reign,6,Sunday,16,,,,0.0,0,24,0
+17771,JASON: Blood Reign,6,Sunday,16,,,,0.0,0,36,0
 17771,JASON: Blood Reign,6,Sunday,17,,,,0.0,0,50,0
 17771,JASON: Blood Reign,6,Sunday,18,0.0,0.0,0,40.0,14,35,2
 17771,JASON: Blood Reign,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17771,JASON: Blood Reign,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17771,JASON: Blood Reign,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17771,JASON: Blood Reign,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17771,JASON: Blood Reign,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17771,JASON: Blood Reign,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17771,JASON: Blood Reign,6,Sunday,23,,,,0.0,0,8,0
-8539,Jersey Devil Coaster,0,Monday,2,,,,0.0,0,27,0
-8539,Jersey Devil Coaster,0,Monday,3,,,,0.0,0,35,0
+8539,Jersey Devil Coaster,0,Monday,2,,,,0.0,0,19,0
+8539,Jersey Devil Coaster,0,Monday,3,,,,0.0,0,31,0
 8539,Jersey Devil Coaster,0,Monday,4,,,,0.0,0,68,0
 8539,Jersey Devil Coaster,0,Monday,5,,,,0.0,0,17,0
 8539,Jersey Devil Coaster,0,Monday,6,,,,0.0,0,7,0
+8539,Jersey Devil Coaster,0,Monday,7,,,,0.0,0,5,0
+8539,Jersey Devil Coaster,0,Monday,8,,,,0.0,0,7,0
 8539,Jersey Devil Coaster,0,Monday,13,45.0,45.0,45,100.0,1,1,1
 8539,Jersey Devil Coaster,0,Monday,14,45.0,45.0,45,35.5,11,31,1
-8539,Jersey Devil Coaster,0,Monday,15,10.0,10.0,10,23.1,9,39,1
-8539,Jersey Devil Coaster,0,Monday,16,10.0,10.0,10,23.1,3,13,1
+8539,Jersey Devil Coaster,0,Monday,15,,,,0.0,0,30,0
+8539,Jersey Devil Coaster,0,Monday,16,,,,0.0,0,10,0
 8539,Jersey Devil Coaster,0,Monday,17,24.3,35.0,35,36.8,14,38,2
 8539,Jersey Devil Coaster,0,Monday,18,30.0,35.0,35,11.8,6,51,2
-8539,Jersey Devil Coaster,0,Monday,19,27.5,50.0,50,35.0,14,40,2
-8539,Jersey Devil Coaster,0,Monday,20,3.0,5.0,5,12.8,5,39,2
-8539,Jersey Devil Coaster,0,Monday,21,,,,0.0,0,30,0
-8539,Jersey Devil Coaster,0,Monday,22,,,,0.0,0,53,0
+8539,Jersey Devil Coaster,0,Monday,19,41.0,50.0,50,16.1,5,31,1
+8539,Jersey Devil Coaster,0,Monday,20,5.0,5.0,5,8.3,3,36,1
+8539,Jersey Devil Coaster,0,Monday,21,,,,0.0,0,28,0
+8539,Jersey Devil Coaster,0,Monday,22,,,,0.0,0,43,0
 8539,Jersey Devil Coaster,0,Monday,23,,,,0.0,0,22,0
 8539,Jersey Devil Coaster,1,Tuesday,0,,,,0.0,0,15,0
 8539,Jersey Devil Coaster,1,Tuesday,1,,,,0.0,0,14,0
@@ -3928,29 +3986,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 8539,Jersey Devil Coaster,6,Sunday,13,1.2,0.0,35,80.0,56,70,8
 8539,Jersey Devil Coaster,6,Sunday,14,12.7,35.0,35,51.2,22,43,6
 8539,Jersey Devil Coaster,6,Sunday,15,8.0,45.0,60,74.5,41,55,6
-8539,Jersey Devil Coaster,6,Sunday,16,15.6,60.0,60,100.0,33,33,6
+8539,Jersey Devil Coaster,6,Sunday,16,11.4,45.0,60,100.0,45,45,7
 8539,Jersey Devil Coaster,6,Sunday,17,17.8,45.0,60,87.9,51,58,10
 8539,Jersey Devil Coaster,6,Sunday,18,35.1,60.0,60,88.2,45,51,9
 8539,Jersey Devil Coaster,6,Sunday,19,19.3,60.0,60,94.1,48,51,9
 8539,Jersey Devil Coaster,6,Sunday,20,19.4,60.0,60,66.7,42,63,10
-8539,Jersey Devil Coaster,6,Sunday,21,18.9,40.0,40,76.1,35,46,5
-8539,Jersey Devil Coaster,6,Sunday,22,24.2,40.0,40,9.8,6,61,3
+8539,Jersey Devil Coaster,6,Sunday,21,18.9,40.0,40,71.4,35,49,5
+8539,Jersey Devil Coaster,6,Sunday,22,24.2,40.0,40,8.6,6,70,3
 8539,Jersey Devil Coaster,6,Sunday,23,,,,0.0,0,12,0
-3250,Jolly Roger,0,Monday,2,,,,0.0,0,27,0
-3250,Jolly Roger,0,Monday,3,,,,0.0,0,35,0
+3250,Jolly Roger,0,Monday,2,,,,0.0,0,19,0
+3250,Jolly Roger,0,Monday,3,,,,0.0,0,31,0
 3250,Jolly Roger,0,Monday,4,,,,0.0,0,68,0
 3250,Jolly Roger,0,Monday,5,,,,0.0,0,17,0
 3250,Jolly Roger,0,Monday,6,,,,0.0,0,7,0
+3250,Jolly Roger,0,Monday,7,,,,0.0,0,5,0
+3250,Jolly Roger,0,Monday,8,,,,0.0,0,7,0
 3250,Jolly Roger,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3250,Jolly Roger,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3250,Jolly Roger,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3250,Jolly Roger,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3250,Jolly Roger,0,Monday,15,,,,0.0,0,30,0
+3250,Jolly Roger,0,Monday,16,,,,0.0,0,10,0
 3250,Jolly Roger,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3250,Jolly Roger,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3250,Jolly Roger,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3250,Jolly Roger,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3250,Jolly Roger,0,Monday,21,,,,0.0,0,30,0
-3250,Jolly Roger,0,Monday,22,,,,0.0,0,53,0
+3250,Jolly Roger,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3250,Jolly Roger,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3250,Jolly Roger,0,Monday,21,,,,0.0,0,28,0
+3250,Jolly Roger,0,Monday,22,,,,0.0,0,43,0
 3250,Jolly Roger,0,Monday,23,,,,0.0,0,22,0
 3250,Jolly Roger,1,Tuesday,0,,,,0.0,0,15,0
 3250,Jolly Roger,1,Tuesday,1,,,,0.0,0,14,0
@@ -4059,29 +4119,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3250,Jolly Roger,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3250,Jolly Roger,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3250,Jolly Roger,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3250,Jolly Roger,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3250,Jolly Roger,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3250,Jolly Roger,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3250,Jolly Roger,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3250,Jolly Roger,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3250,Jolly Roger,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3250,Jolly Roger,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3250,Jolly Roger,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3250,Jolly Roger,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3250,Jolly Roger,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3250,Jolly Roger,6,Sunday,23,,,,0.0,0,12,0
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,2,,,,0.0,0,27,0
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,3,,,,0.0,0,35,0
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,2,,,,0.0,0,19,0
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,3,,,,0.0,0,31,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,4,,,,0.0,0,68,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,5,,,,0.0,0,17,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,6,,,,0.0,0,7,0
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,7,,,,0.0,0,5,0
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,8,,,,0.0,0,7,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,13,30.0,30.0,30,100.0,1,1,1
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,14,30.0,30.0,30,35.5,11,31,1
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,15,,,,0.0,0,30,0
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,16,,,,0.0,0,10,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,17,34.1,45.0,45,28.9,11,38,2
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,18,36.4,45.0,45,13.7,7,51,2
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,19,7.1,20.0,20,35.0,14,40,2
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,20,12.0,20.0,20,12.8,5,39,2
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,21,,,,0.0,0,30,0
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,22,,,,0.0,0,53,0
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,19,20.0,20.0,20,16.1,5,31,1
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,20,20.0,20.0,20,8.3,3,36,1
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,21,,,,0.0,0,28,0
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,22,,,,0.0,0,43,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,0,Monday,23,,,,0.0,0,22,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,1,Tuesday,0,,,,0.0,0,15,0
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,1,Tuesday,1,,,,0.0,0,14,0
@@ -4190,29 +4252,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,13,4.8,15.0,60,71.4,50,70,7
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,14,18.8,45.0,45,60.5,26,43,6
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,15,11.4,45.0,45,80.0,44,55,7
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,16,16.7,45.0,50,100.0,33,33,6
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,16,12.5,45.0,50,97.8,44,45,7
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,17,23.4,60.0,75,100.0,58,58,10
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,18,24.2,75.0,75,86.3,44,51,9
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,19,20.4,60.0,60,78.4,40,51,8
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,20,16.2,45.0,45,63.5,40,63,9
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,21,33.6,75.0,75,76.1,35,46,5
-3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,22,32.5,75.0,75,9.8,6,61,3
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,21,33.6,75.0,75,71.4,35,49,5
+3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,22,32.5,75.0,75,8.6,6,70,3
 3916,JUSTICE LEAGUE™: Battle for METROPOLIS,6,Sunday,23,,,,0.0,0,12,0
-10077,Lil' Devil Coaster,0,Monday,2,,,,0.0,0,27,0
-10077,Lil' Devil Coaster,0,Monday,3,,,,0.0,0,35,0
+10077,Lil' Devil Coaster,0,Monday,2,,,,0.0,0,19,0
+10077,Lil' Devil Coaster,0,Monday,3,,,,0.0,0,31,0
 10077,Lil' Devil Coaster,0,Monday,4,,,,0.0,0,68,0
 10077,Lil' Devil Coaster,0,Monday,5,,,,0.0,0,17,0
 10077,Lil' Devil Coaster,0,Monday,6,,,,0.0,0,7,0
+10077,Lil' Devil Coaster,0,Monday,7,,,,0.0,0,5,0
+10077,Lil' Devil Coaster,0,Monday,8,,,,0.0,0,7,0
 10077,Lil' Devil Coaster,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 10077,Lil' Devil Coaster,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-10077,Lil' Devil Coaster,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-10077,Lil' Devil Coaster,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+10077,Lil' Devil Coaster,0,Monday,15,,,,0.0,0,30,0
+10077,Lil' Devil Coaster,0,Monday,16,,,,0.0,0,10,0
 10077,Lil' Devil Coaster,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 10077,Lil' Devil Coaster,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-10077,Lil' Devil Coaster,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-10077,Lil' Devil Coaster,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-10077,Lil' Devil Coaster,0,Monday,21,,,,0.0,0,30,0
-10077,Lil' Devil Coaster,0,Monday,22,,,,0.0,0,53,0
+10077,Lil' Devil Coaster,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+10077,Lil' Devil Coaster,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+10077,Lil' Devil Coaster,0,Monday,21,,,,0.0,0,28,0
+10077,Lil' Devil Coaster,0,Monday,22,,,,0.0,0,43,0
 10077,Lil' Devil Coaster,0,Monday,23,,,,0.0,0,22,0
 10077,Lil' Devil Coaster,1,Tuesday,0,,,,0.0,0,15,0
 10077,Lil' Devil Coaster,1,Tuesday,1,,,,0.0,0,14,0
@@ -4321,29 +4385,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 10077,Lil' Devil Coaster,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 10077,Lil' Devil Coaster,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 10077,Lil' Devil Coaster,6,Sunday,15,0.0,0.0,0,90.9,50,55,7
-10077,Lil' Devil Coaster,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+10077,Lil' Devil Coaster,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 10077,Lil' Devil Coaster,6,Sunday,17,0.0,0.0,0,98.3,57,58,10
 10077,Lil' Devil Coaster,6,Sunday,18,0.0,0.0,0,98.0,50,51,9
 10077,Lil' Devil Coaster,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 10077,Lil' Devil Coaster,6,Sunday,20,0.0,0.0,0,68.3,43,63,10
-10077,Lil' Devil Coaster,6,Sunday,21,0.0,0.0,0,69.6,32,46,5
-10077,Lil' Devil Coaster,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+10077,Lil' Devil Coaster,6,Sunday,21,0.0,0.0,0,65.3,32,49,5
+10077,Lil' Devil Coaster,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 10077,Lil' Devil Coaster,6,Sunday,23,,,,0.0,0,12,0
-10533,Medusa,0,Monday,2,,,,0.0,0,27,0
-10533,Medusa,0,Monday,3,,,,0.0,0,35,0
+10533,Medusa,0,Monday,2,,,,0.0,0,19,0
+10533,Medusa,0,Monday,3,,,,0.0,0,31,0
 10533,Medusa,0,Monday,4,,,,0.0,0,68,0
 10533,Medusa,0,Monday,5,,,,0.0,0,17,0
 10533,Medusa,0,Monday,6,,,,0.0,0,7,0
+10533,Medusa,0,Monday,7,,,,0.0,0,5,0
+10533,Medusa,0,Monday,8,,,,0.0,0,7,0
 10533,Medusa,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 10533,Medusa,0,Monday,14,0.0,0.0,0,22.6,7,31,1
-10533,Medusa,0,Monday,15,5.0,5.0,5,23.1,9,39,1
-10533,Medusa,0,Monday,16,5.0,5.0,5,23.1,3,13,1
+10533,Medusa,0,Monday,15,,,,0.0,0,30,0
+10533,Medusa,0,Monday,16,,,,0.0,0,10,0
 10533,Medusa,0,Monday,17,46.5,65.0,65,44.7,17,38,2
 10533,Medusa,0,Monday,18,37.1,40.0,40,13.7,7,51,2
-10533,Medusa,0,Monday,19,10.4,20.0,20,35.0,14,40,2
-10533,Medusa,0,Monday,20,14.0,20.0,20,12.8,5,39,2
-10533,Medusa,0,Monday,21,,,,0.0,0,30,0
-10533,Medusa,0,Monday,22,,,,0.0,0,53,0
+10533,Medusa,0,Monday,19,20.0,20.0,20,16.1,5,31,1
+10533,Medusa,0,Monday,20,20.0,20.0,20,8.3,3,36,1
+10533,Medusa,0,Monday,21,,,,0.0,0,28,0
+10533,Medusa,0,Monday,22,,,,0.0,0,43,0
 10533,Medusa,0,Monday,23,,,,0.0,0,22,0
 10533,Medusa,1,Tuesday,0,,,,0.0,0,15,0
 10533,Medusa,1,Tuesday,1,,,,0.0,0,14,0
@@ -4452,29 +4518,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 10533,Medusa,6,Sunday,13,0.9,0.0,20,64.3,45,70,6
 10533,Medusa,6,Sunday,14,17.3,30.0,30,34.9,15,43,4
 10533,Medusa,6,Sunday,15,17.7,60.0,60,63.6,35,55,5
-10533,Medusa,6,Sunday,16,22.4,60.0,90,100.0,33,33,6
+10533,Medusa,6,Sunday,16,22.4,60.0,90,73.3,33,45,6
 10533,Medusa,6,Sunday,17,20.4,45.0,90,77.6,45,58,9
 10533,Medusa,6,Sunday,18,38.4,75.0,75,68.6,35,51,7
 10533,Medusa,6,Sunday,19,15.8,40.0,45,86.3,44,51,7
 10533,Medusa,6,Sunday,20,11.0,40.0,40,39.7,25,63,7
-10533,Medusa,6,Sunday,21,8.7,30.0,30,76.1,35,46,5
-10533,Medusa,6,Sunday,22,15.0,30.0,30,9.8,6,61,3
+10533,Medusa,6,Sunday,21,8.7,30.0,30,71.4,35,49,5
+10533,Medusa,6,Sunday,22,15.0,30.0,30,8.6,6,70,3
 10533,Medusa,6,Sunday,23,,,,0.0,0,12,0
-3253,Nitro,0,Monday,2,,,,0.0,0,27,0
-3253,Nitro,0,Monday,3,,,,0.0,0,35,0
+3253,Nitro,0,Monday,2,,,,0.0,0,19,0
+3253,Nitro,0,Monday,3,,,,0.0,0,31,0
 3253,Nitro,0,Monday,4,,,,0.0,0,68,0
 3253,Nitro,0,Monday,5,,,,0.0,0,17,0
 3253,Nitro,0,Monday,6,,,,0.0,0,7,0
+3253,Nitro,0,Monday,7,,,,0.0,0,5,0
+3253,Nitro,0,Monday,8,,,,0.0,0,7,0
 3253,Nitro,0,Monday,13,30.0,30.0,30,100.0,1,1,1
 3253,Nitro,0,Monday,14,30.0,30.0,30,35.5,11,31,1
-3253,Nitro,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3253,Nitro,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3253,Nitro,0,Monday,15,,,,0.0,0,30,0
+3253,Nitro,0,Monday,16,,,,0.0,0,10,0
 3253,Nitro,0,Monday,17,51.0,60.0,60,26.3,10,38,1
 3253,Nitro,0,Monday,18,60.0,60.0,60,3.9,2,51,1
-3253,Nitro,0,Monday,19,3.6,10.0,10,35.0,14,40,2
-3253,Nitro,0,Monday,20,6.0,10.0,10,12.8,5,39,2
-3253,Nitro,0,Monday,21,,,,0.0,0,30,0
-3253,Nitro,0,Monday,22,,,,0.0,0,53,0
+3253,Nitro,0,Monday,19,10.0,10.0,10,16.1,5,31,1
+3253,Nitro,0,Monday,20,10.0,10.0,10,8.3,3,36,1
+3253,Nitro,0,Monday,21,,,,0.0,0,28,0
+3253,Nitro,0,Monday,22,,,,0.0,0,43,0
 3253,Nitro,0,Monday,23,,,,0.0,0,22,0
 3253,Nitro,1,Tuesday,0,,,,0.0,0,15,0
 3253,Nitro,1,Tuesday,1,,,,0.0,0,14,0
@@ -4583,19 +4651,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3253,Nitro,6,Sunday,13,1.9,0.0,25,38.6,27,70,4
 3253,Nitro,6,Sunday,14,29.2,45.0,45,27.9,12,43,2
 3253,Nitro,6,Sunday,15,6.4,30.0,50,45.5,25,55,3
-3253,Nitro,6,Sunday,16,13.8,50.0,50,87.9,29,33,5
+3253,Nitro,6,Sunday,16,13.8,50.0,50,64.4,29,45,5
 3253,Nitro,6,Sunday,17,4.3,0.0,60,48.3,28,58,6
 3253,Nitro,6,Sunday,18,11.7,45.0,60,51.0,26,51,4
 3253,Nitro,6,Sunday,19,10.9,45.0,45,64.7,33,51,5
 3253,Nitro,6,Sunday,20,3.2,20.0,20,39.7,25,63,6
-3253,Nitro,6,Sunday,21,8.6,20.0,20,45.7,21,46,3
-3253,Nitro,6,Sunday,22,3.3,10.0,10,4.9,3,61,2
+3253,Nitro,6,Sunday,21,8.6,20.0,20,42.9,21,49,3
+3253,Nitro,6,Sunday,22,3.3,10.0,10,4.3,3,70,2
 3253,Nitro,6,Sunday,23,,,,0.0,0,12,0
 17772,Plaza De La Muerte,0,Monday,2,,,,0.0,0,10,0
 17772,Plaza De La Muerte,0,Monday,3,,,,0.0,0,27,0
 17772,Plaza De La Muerte,0,Monday,4,,,,0.0,0,57,0
 17772,Plaza De La Muerte,0,Monday,5,,,,0.0,0,17,0
 17772,Plaza De La Muerte,0,Monday,6,,,,0.0,0,7,0
+17772,Plaza De La Muerte,0,Monday,7,,,,0.0,0,5,0
+17772,Plaza De La Muerte,0,Monday,8,,,,0.0,0,7,0
 17772,Plaza De La Muerte,0,Monday,14,,,,0.0,0,11,0
 17772,Plaza De La Muerte,0,Monday,15,,,,0.0,0,27,0
 17772,Plaza De La Muerte,0,Monday,16,,,,0.0,0,10,0
@@ -4706,29 +4776,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17772,Plaza De La Muerte,6,Sunday,13,,,,0.0,0,60,0
 17772,Plaza De La Muerte,6,Sunday,14,,,,0.0,0,33,0
 17772,Plaza De La Muerte,6,Sunday,15,,,,0.0,0,40,0
-17772,Plaza De La Muerte,6,Sunday,16,,,,0.0,0,24,0
+17772,Plaza De La Muerte,6,Sunday,16,,,,0.0,0,36,0
 17772,Plaza De La Muerte,6,Sunday,17,,,,0.0,0,50,0
 17772,Plaza De La Muerte,6,Sunday,18,0.0,0.0,0,22.9,8,35,1
 17772,Plaza De La Muerte,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17772,Plaza De La Muerte,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17772,Plaza De La Muerte,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17772,Plaza De La Muerte,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17772,Plaza De La Muerte,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17772,Plaza De La Muerte,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17772,Plaza De La Muerte,6,Sunday,23,,,,0.0,0,8,0
-15617,Porky Pig Camp Wagons,0,Monday,2,,,,0.0,0,27,0
-15617,Porky Pig Camp Wagons,0,Monday,3,,,,0.0,0,35,0
+15617,Porky Pig Camp Wagons,0,Monday,2,,,,0.0,0,19,0
+15617,Porky Pig Camp Wagons,0,Monday,3,,,,0.0,0,31,0
 15617,Porky Pig Camp Wagons,0,Monday,4,,,,0.0,0,68,0
 15617,Porky Pig Camp Wagons,0,Monday,5,,,,0.0,0,17,0
 15617,Porky Pig Camp Wagons,0,Monday,6,,,,0.0,0,7,0
+15617,Porky Pig Camp Wagons,0,Monday,7,,,,0.0,0,5,0
+15617,Porky Pig Camp Wagons,0,Monday,8,,,,0.0,0,7,0
 15617,Porky Pig Camp Wagons,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 15617,Porky Pig Camp Wagons,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-15617,Porky Pig Camp Wagons,0,Monday,15,,,,0.0,0,39,0
-15617,Porky Pig Camp Wagons,0,Monday,16,,,,0.0,0,13,0
+15617,Porky Pig Camp Wagons,0,Monday,15,,,,0.0,0,30,0
+15617,Porky Pig Camp Wagons,0,Monday,16,,,,0.0,0,10,0
 15617,Porky Pig Camp Wagons,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 15617,Porky Pig Camp Wagons,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-15617,Porky Pig Camp Wagons,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-15617,Porky Pig Camp Wagons,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-15617,Porky Pig Camp Wagons,0,Monday,21,,,,0.0,0,30,0
-15617,Porky Pig Camp Wagons,0,Monday,22,,,,0.0,0,53,0
+15617,Porky Pig Camp Wagons,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+15617,Porky Pig Camp Wagons,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+15617,Porky Pig Camp Wagons,0,Monday,21,,,,0.0,0,28,0
+15617,Porky Pig Camp Wagons,0,Monday,22,,,,0.0,0,43,0
 15617,Porky Pig Camp Wagons,0,Monday,23,,,,0.0,0,22,0
 15617,Porky Pig Camp Wagons,1,Tuesday,0,,,,0.0,0,15,0
 15617,Porky Pig Camp Wagons,1,Tuesday,1,,,,0.0,0,14,0
@@ -4837,29 +4909,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 15617,Porky Pig Camp Wagons,6,Sunday,13,0.0,0.0,0,70.0,49,70,7
 15617,Porky Pig Camp Wagons,6,Sunday,14,0.0,0.0,0,41.9,18,43,4
 15617,Porky Pig Camp Wagons,6,Sunday,15,0.0,0.0,0,74.5,41,55,5
-15617,Porky Pig Camp Wagons,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+15617,Porky Pig Camp Wagons,6,Sunday,16,0.0,0.0,0,73.3,33,45,6
 15617,Porky Pig Camp Wagons,6,Sunday,17,0.0,0.0,0,67.2,39,58,8
 15617,Porky Pig Camp Wagons,6,Sunday,18,0.0,0.0,0,52.9,27,51,6
 15617,Porky Pig Camp Wagons,6,Sunday,19,0.0,0.0,0,41.2,21,51,3
 15617,Porky Pig Camp Wagons,6,Sunday,20,0.0,0.0,0,12.7,8,63,3
-15617,Porky Pig Camp Wagons,6,Sunday,21,0.0,0.0,0,30.4,14,46,2
-15617,Porky Pig Camp Wagons,6,Sunday,22,0.0,0.0,0,4.9,3,61,2
+15617,Porky Pig Camp Wagons,6,Sunday,21,0.0,0.0,0,28.6,14,49,2
+15617,Porky Pig Camp Wagons,6,Sunday,22,0.0,0.0,0,4.3,3,70,2
 15617,Porky Pig Camp Wagons,6,Sunday,23,,,,0.0,0,12,0
-3257,Raja’s Rickshaws,0,Monday,2,,,,0.0,0,27,0
-3257,Raja’s Rickshaws,0,Monday,3,,,,0.0,0,35,0
+3257,Raja’s Rickshaws,0,Monday,2,,,,0.0,0,19,0
+3257,Raja’s Rickshaws,0,Monday,3,,,,0.0,0,31,0
 3257,Raja’s Rickshaws,0,Monday,4,,,,0.0,0,68,0
 3257,Raja’s Rickshaws,0,Monday,5,,,,0.0,0,17,0
 3257,Raja’s Rickshaws,0,Monday,6,,,,0.0,0,7,0
+3257,Raja’s Rickshaws,0,Monday,7,,,,0.0,0,5,0
+3257,Raja’s Rickshaws,0,Monday,8,,,,0.0,0,7,0
 3257,Raja’s Rickshaws,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3257,Raja’s Rickshaws,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3257,Raja’s Rickshaws,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3257,Raja’s Rickshaws,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3257,Raja’s Rickshaws,0,Monday,15,,,,0.0,0,30,0
+3257,Raja’s Rickshaws,0,Monday,16,,,,0.0,0,10,0
 3257,Raja’s Rickshaws,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3257,Raja’s Rickshaws,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3257,Raja’s Rickshaws,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3257,Raja’s Rickshaws,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3257,Raja’s Rickshaws,0,Monday,21,,,,0.0,0,30,0
-3257,Raja’s Rickshaws,0,Monday,22,,,,0.0,0,53,0
+3257,Raja’s Rickshaws,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3257,Raja’s Rickshaws,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3257,Raja’s Rickshaws,0,Monday,21,,,,0.0,0,28,0
+3257,Raja’s Rickshaws,0,Monday,22,,,,0.0,0,43,0
 3257,Raja’s Rickshaws,0,Monday,23,,,,0.0,0,22,0
 3257,Raja’s Rickshaws,1,Tuesday,0,,,,0.0,0,15,0
 3257,Raja’s Rickshaws,1,Tuesday,1,,,,0.0,0,14,0
@@ -4968,29 +5042,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3257,Raja’s Rickshaws,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3257,Raja’s Rickshaws,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3257,Raja’s Rickshaws,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3257,Raja’s Rickshaws,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3257,Raja’s Rickshaws,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3257,Raja’s Rickshaws,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3257,Raja’s Rickshaws,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3257,Raja’s Rickshaws,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3257,Raja’s Rickshaws,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3257,Raja’s Rickshaws,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3257,Raja’s Rickshaws,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3257,Raja’s Rickshaws,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3257,Raja’s Rickshaws,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3257,Raja’s Rickshaws,6,Sunday,23,,,,0.0,0,12,0
-15829,Roaring Rapids,0,Monday,2,,,,0.0,0,27,0
-15829,Roaring Rapids,0,Monday,3,,,,0.0,0,35,0
+15829,Roaring Rapids,0,Monday,2,,,,0.0,0,19,0
+15829,Roaring Rapids,0,Monday,3,,,,0.0,0,31,0
 15829,Roaring Rapids,0,Monday,4,,,,0.0,0,68,0
 15829,Roaring Rapids,0,Monday,5,,,,0.0,0,17,0
 15829,Roaring Rapids,0,Monday,6,,,,0.0,0,7,0
+15829,Roaring Rapids,0,Monday,7,,,,0.0,0,5,0
+15829,Roaring Rapids,0,Monday,8,,,,0.0,0,7,0
 15829,Roaring Rapids,0,Monday,13,,,,0.0,0,1,0
 15829,Roaring Rapids,0,Monday,14,,,,0.0,0,31,0
-15829,Roaring Rapids,0,Monday,15,,,,0.0,0,39,0
-15829,Roaring Rapids,0,Monday,16,,,,0.0,0,13,0
+15829,Roaring Rapids,0,Monday,15,,,,0.0,0,30,0
+15829,Roaring Rapids,0,Monday,16,,,,0.0,0,10,0
 15829,Roaring Rapids,0,Monday,17,,,,0.0,0,38,0
 15829,Roaring Rapids,0,Monday,18,,,,0.0,0,51,0
-15829,Roaring Rapids,0,Monday,19,,,,0.0,0,40,0
-15829,Roaring Rapids,0,Monday,20,,,,0.0,0,39,0
-15829,Roaring Rapids,0,Monday,21,,,,0.0,0,30,0
-15829,Roaring Rapids,0,Monday,22,,,,0.0,0,53,0
+15829,Roaring Rapids,0,Monday,19,,,,0.0,0,31,0
+15829,Roaring Rapids,0,Monday,20,,,,0.0,0,36,0
+15829,Roaring Rapids,0,Monday,21,,,,0.0,0,28,0
+15829,Roaring Rapids,0,Monday,22,,,,0.0,0,43,0
 15829,Roaring Rapids,0,Monday,23,,,,0.0,0,22,0
 15829,Roaring Rapids,1,Tuesday,0,,,,0.0,0,15,0
 15829,Roaring Rapids,1,Tuesday,1,,,,0.0,0,14,0
@@ -5099,29 +5175,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 15829,Roaring Rapids,6,Sunday,13,,,,0.0,0,70,0
 15829,Roaring Rapids,6,Sunday,14,,,,0.0,0,43,0
 15829,Roaring Rapids,6,Sunday,15,,,,0.0,0,55,0
-15829,Roaring Rapids,6,Sunday,16,,,,0.0,0,33,0
+15829,Roaring Rapids,6,Sunday,16,,,,0.0,0,45,0
 15829,Roaring Rapids,6,Sunday,17,,,,0.0,0,58,0
 15829,Roaring Rapids,6,Sunday,18,,,,0.0,0,51,0
 15829,Roaring Rapids,6,Sunday,19,,,,0.0,0,51,0
 15829,Roaring Rapids,6,Sunday,20,,,,0.0,0,63,0
-15829,Roaring Rapids,6,Sunday,21,,,,0.0,0,46,0
-15829,Roaring Rapids,6,Sunday,22,,,,0.0,0,61,0
+15829,Roaring Rapids,6,Sunday,21,,,,0.0,0,49,0
+15829,Roaring Rapids,6,Sunday,22,,,,0.0,0,70,0
 15829,Roaring Rapids,6,Sunday,23,,,,0.0,0,12,0
-3261,Runaway Train,0,Monday,2,,,,0.0,0,27,0
-3261,Runaway Train,0,Monday,3,,,,0.0,0,35,0
+3261,Runaway Train,0,Monday,2,,,,0.0,0,19,0
+3261,Runaway Train,0,Monday,3,,,,0.0,0,31,0
 3261,Runaway Train,0,Monday,4,,,,0.0,0,68,0
 3261,Runaway Train,0,Monday,5,,,,0.0,0,17,0
 3261,Runaway Train,0,Monday,6,,,,0.0,0,7,0
+3261,Runaway Train,0,Monday,7,,,,0.0,0,5,0
+3261,Runaway Train,0,Monday,8,,,,0.0,0,7,0
 3261,Runaway Train,0,Monday,13,,,,0.0,0,1,0
 3261,Runaway Train,0,Monday,14,,,,0.0,0,31,0
-3261,Runaway Train,0,Monday,15,,,,0.0,0,39,0
-3261,Runaway Train,0,Monday,16,,,,0.0,0,13,0
+3261,Runaway Train,0,Monday,15,,,,0.0,0,30,0
+3261,Runaway Train,0,Monday,16,,,,0.0,0,10,0
 3261,Runaway Train,0,Monday,17,,,,0.0,0,38,0
 3261,Runaway Train,0,Monday,18,,,,0.0,0,51,0
-3261,Runaway Train,0,Monday,19,,,,0.0,0,40,0
-3261,Runaway Train,0,Monday,20,,,,0.0,0,39,0
-3261,Runaway Train,0,Monday,21,,,,0.0,0,30,0
-3261,Runaway Train,0,Monday,22,,,,0.0,0,53,0
+3261,Runaway Train,0,Monday,19,,,,0.0,0,31,0
+3261,Runaway Train,0,Monday,20,,,,0.0,0,36,0
+3261,Runaway Train,0,Monday,21,,,,0.0,0,28,0
+3261,Runaway Train,0,Monday,22,,,,0.0,0,43,0
 3261,Runaway Train,0,Monday,23,,,,0.0,0,22,0
 3261,Runaway Train,1,Tuesday,0,,,,0.0,0,15,0
 3261,Runaway Train,1,Tuesday,1,,,,0.0,0,14,0
@@ -5230,29 +5308,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3261,Runaway Train,6,Sunday,13,,,,0.0,0,70,0
 3261,Runaway Train,6,Sunday,14,,,,0.0,0,43,0
 3261,Runaway Train,6,Sunday,15,,,,0.0,0,55,0
-3261,Runaway Train,6,Sunday,16,,,,0.0,0,33,0
+3261,Runaway Train,6,Sunday,16,,,,0.0,0,45,0
 3261,Runaway Train,6,Sunday,17,,,,0.0,0,58,0
 3261,Runaway Train,6,Sunday,18,,,,0.0,0,51,0
 3261,Runaway Train,6,Sunday,19,,,,0.0,0,51,0
 3261,Runaway Train,6,Sunday,20,,,,0.0,0,63,0
-3261,Runaway Train,6,Sunday,21,,,,0.0,0,46,0
-3261,Runaway Train,6,Sunday,22,,,,0.0,0,61,0
+3261,Runaway Train,6,Sunday,21,,,,0.0,0,49,0
+3261,Runaway Train,6,Sunday,22,,,,0.0,0,70,0
 3261,Runaway Train,6,Sunday,23,,,,0.0,0,12,0
-3274,Safari Off-Road Adventure,0,Monday,2,,,,0.0,0,27,0
-3274,Safari Off-Road Adventure,0,Monday,3,,,,0.0,0,35,0
+3274,Safari Off-Road Adventure,0,Monday,2,,,,0.0,0,19,0
+3274,Safari Off-Road Adventure,0,Monday,3,,,,0.0,0,31,0
 3274,Safari Off-Road Adventure,0,Monday,4,,,,0.0,0,68,0
 3274,Safari Off-Road Adventure,0,Monday,5,,,,0.0,0,17,0
 3274,Safari Off-Road Adventure,0,Monday,6,,,,0.0,0,7,0
+3274,Safari Off-Road Adventure,0,Monday,7,,,,0.0,0,5,0
+3274,Safari Off-Road Adventure,0,Monday,8,,,,0.0,0,7,0
 3274,Safari Off-Road Adventure,0,Monday,13,,,,0.0,0,1,0
 3274,Safari Off-Road Adventure,0,Monday,14,,,,0.0,0,31,0
-3274,Safari Off-Road Adventure,0,Monday,15,,,,0.0,0,39,0
-3274,Safari Off-Road Adventure,0,Monday,16,,,,0.0,0,13,0
+3274,Safari Off-Road Adventure,0,Monday,15,,,,0.0,0,30,0
+3274,Safari Off-Road Adventure,0,Monday,16,,,,0.0,0,10,0
 3274,Safari Off-Road Adventure,0,Monday,17,,,,0.0,0,38,0
 3274,Safari Off-Road Adventure,0,Monday,18,,,,0.0,0,51,0
-3274,Safari Off-Road Adventure,0,Monday,19,,,,0.0,0,40,0
-3274,Safari Off-Road Adventure,0,Monday,20,,,,0.0,0,39,0
-3274,Safari Off-Road Adventure,0,Monday,21,,,,0.0,0,30,0
-3274,Safari Off-Road Adventure,0,Monday,22,,,,0.0,0,53,0
+3274,Safari Off-Road Adventure,0,Monday,19,,,,0.0,0,31,0
+3274,Safari Off-Road Adventure,0,Monday,20,,,,0.0,0,36,0
+3274,Safari Off-Road Adventure,0,Monday,21,,,,0.0,0,28,0
+3274,Safari Off-Road Adventure,0,Monday,22,,,,0.0,0,43,0
 3274,Safari Off-Road Adventure,0,Monday,23,,,,0.0,0,22,0
 3274,Safari Off-Road Adventure,1,Tuesday,0,,,,0.0,0,15,0
 3274,Safari Off-Road Adventure,1,Tuesday,1,,,,0.0,0,14,0
@@ -5361,29 +5441,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3274,Safari Off-Road Adventure,6,Sunday,13,16.4,45.0,45,31.4,22,70,3
 3274,Safari Off-Road Adventure,6,Sunday,14,6.7,10.0,10,14.0,6,43,2
 3274,Safari Off-Road Adventure,6,Sunday,15,50.0,90.0,90,29.1,16,55,2
-3274,Safari Off-Road Adventure,6,Sunday,16,90.0,90.0,90,6.1,2,33,1
+3274,Safari Off-Road Adventure,6,Sunday,16,90.0,90.0,90,4.4,2,45,1
 3274,Safari Off-Road Adventure,6,Sunday,17,,,,0.0,0,58,0
 3274,Safari Off-Road Adventure,6,Sunday,18,,,,0.0,0,51,0
 3274,Safari Off-Road Adventure,6,Sunday,19,,,,0.0,0,51,0
 3274,Safari Off-Road Adventure,6,Sunday,20,,,,0.0,0,63,0
-3274,Safari Off-Road Adventure,6,Sunday,21,,,,0.0,0,46,0
-3274,Safari Off-Road Adventure,6,Sunday,22,,,,0.0,0,61,0
+3274,Safari Off-Road Adventure,6,Sunday,21,,,,0.0,0,49,0
+3274,Safari Off-Road Adventure,6,Sunday,22,,,,0.0,0,70,0
 3274,Safari Off-Road Adventure,6,Sunday,23,,,,0.0,0,12,0
-3283,Saw Mill Log Flume,0,Monday,2,,,,0.0,0,27,0
-3283,Saw Mill Log Flume,0,Monday,3,,,,0.0,0,35,0
+3283,Saw Mill Log Flume,0,Monday,2,,,,0.0,0,19,0
+3283,Saw Mill Log Flume,0,Monday,3,,,,0.0,0,31,0
 3283,Saw Mill Log Flume,0,Monday,4,,,,0.0,0,68,0
 3283,Saw Mill Log Flume,0,Monday,5,,,,0.0,0,17,0
 3283,Saw Mill Log Flume,0,Monday,6,,,,0.0,0,7,0
+3283,Saw Mill Log Flume,0,Monday,7,,,,0.0,0,5,0
+3283,Saw Mill Log Flume,0,Monday,8,,,,0.0,0,7,0
 3283,Saw Mill Log Flume,0,Monday,13,45.0,45.0,45,100.0,1,1,1
 3283,Saw Mill Log Flume,0,Monday,14,45.0,45.0,45,35.5,11,31,1
-3283,Saw Mill Log Flume,0,Monday,15,30.0,30.0,30,23.1,9,39,1
-3283,Saw Mill Log Flume,0,Monday,16,30.0,30.0,30,23.1,3,13,1
+3283,Saw Mill Log Flume,0,Monday,15,,,,0.0,0,30,0
+3283,Saw Mill Log Flume,0,Monday,16,,,,0.0,0,10,0
 3283,Saw Mill Log Flume,0,Monday,17,,,,0.0,0,38,0
 3283,Saw Mill Log Flume,0,Monday,18,45.0,45.0,45,3.9,2,51,1
-3283,Saw Mill Log Flume,0,Monday,19,22.5,45.0,45,35.0,14,40,2
-3283,Saw Mill Log Flume,0,Monday,20,31.0,45.0,45,12.8,5,39,2
-3283,Saw Mill Log Flume,0,Monday,21,,,,0.0,0,30,0
-3283,Saw Mill Log Flume,0,Monday,22,,,,0.0,0,53,0
+3283,Saw Mill Log Flume,0,Monday,19,45.0,45.0,45,16.1,5,31,1
+3283,Saw Mill Log Flume,0,Monday,20,45.0,45.0,45,8.3,3,36,1
+3283,Saw Mill Log Flume,0,Monday,21,,,,0.0,0,28,0
+3283,Saw Mill Log Flume,0,Monday,22,,,,0.0,0,43,0
 3283,Saw Mill Log Flume,0,Monday,23,,,,0.0,0,22,0
 3283,Saw Mill Log Flume,1,Tuesday,0,,,,0.0,0,15,0
 3283,Saw Mill Log Flume,1,Tuesday,1,,,,0.0,0,14,0
@@ -5492,29 +5574,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3283,Saw Mill Log Flume,6,Sunday,13,6.0,30.0,30,14.3,10,70,2
 3283,Saw Mill Log Flume,6,Sunday,14,30.0,30.0,30,23.3,10,43,1
 3283,Saw Mill Log Flume,6,Sunday,15,24.0,90.0,90,27.3,15,55,2
-3283,Saw Mill Log Flume,6,Sunday,16,40.0,90.0,90,54.5,18,33,3
+3283,Saw Mill Log Flume,6,Sunday,16,40.0,90.0,90,40.0,18,45,3
 3283,Saw Mill Log Flume,6,Sunday,17,21.8,90.0,90,19.0,11,58,3
 3283,Saw Mill Log Flume,6,Sunday,18,60.0,90.0,90,31.4,16,51,2
 3283,Saw Mill Log Flume,6,Sunday,19,5.2,10.0,10,41.2,21,51,3
 3283,Saw Mill Log Flume,6,Sunday,20,7.5,10.0,10,12.7,8,63,3
-3283,Saw Mill Log Flume,6,Sunday,21,7.9,10.0,10,30.4,14,46,2
-3283,Saw Mill Log Flume,6,Sunday,22,3.3,10.0,10,4.9,3,61,2
+3283,Saw Mill Log Flume,6,Sunday,21,7.9,10.0,10,28.6,14,49,2
+3283,Saw Mill Log Flume,6,Sunday,22,3.3,10.0,10,4.3,3,70,2
 3283,Saw Mill Log Flume,6,Sunday,23,,,,0.0,0,12,0
-15727,Scrambler,0,Monday,2,,,,0.0,0,27,0
-15727,Scrambler,0,Monday,3,,,,0.0,0,35,0
+15727,Scrambler,0,Monday,2,,,,0.0,0,19,0
+15727,Scrambler,0,Monday,3,,,,0.0,0,31,0
 15727,Scrambler,0,Monday,4,,,,0.0,0,68,0
 15727,Scrambler,0,Monday,5,,,,0.0,0,17,0
 15727,Scrambler,0,Monday,6,,,,0.0,0,7,0
+15727,Scrambler,0,Monday,7,,,,0.0,0,5,0
+15727,Scrambler,0,Monday,8,,,,0.0,0,7,0
 15727,Scrambler,0,Monday,13,,,,0.0,0,1,0
 15727,Scrambler,0,Monday,14,,,,0.0,0,31,0
-15727,Scrambler,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-15727,Scrambler,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+15727,Scrambler,0,Monday,15,,,,0.0,0,30,0
+15727,Scrambler,0,Monday,16,,,,0.0,0,10,0
 15727,Scrambler,0,Monday,17,0.0,0.0,0,18.4,7,38,1
 15727,Scrambler,0,Monday,18,0.0,0.0,0,9.8,5,51,1
-15727,Scrambler,0,Monday,19,0.0,0.0,0,22.5,9,40,1
-15727,Scrambler,0,Monday,20,0.0,0.0,0,5.1,2,39,1
-15727,Scrambler,0,Monday,21,,,,0.0,0,30,0
-15727,Scrambler,0,Monday,22,,,,0.0,0,53,0
+15727,Scrambler,0,Monday,19,,,,0.0,0,31,0
+15727,Scrambler,0,Monday,20,,,,0.0,0,36,0
+15727,Scrambler,0,Monday,21,,,,0.0,0,28,0
+15727,Scrambler,0,Monday,22,,,,0.0,0,43,0
 15727,Scrambler,0,Monday,23,,,,0.0,0,22,0
 15727,Scrambler,1,Tuesday,0,,,,0.0,0,15,0
 15727,Scrambler,1,Tuesday,1,,,,0.0,0,14,0
@@ -5623,29 +5707,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 15727,Scrambler,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 15727,Scrambler,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 15727,Scrambler,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-15727,Scrambler,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+15727,Scrambler,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 15727,Scrambler,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 15727,Scrambler,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 15727,Scrambler,6,Sunday,19,0.0,0.0,0,72.5,37,51,8
 15727,Scrambler,6,Sunday,20,0.0,0.0,0,63.5,40,63,9
-15727,Scrambler,6,Sunday,21,0.0,0.0,0,52.2,24,46,4
-15727,Scrambler,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
+15727,Scrambler,6,Sunday,21,0.0,0.0,0,49.0,24,49,4
+15727,Scrambler,6,Sunday,22,0.0,0.0,0,7.1,5,70,2
 15727,Scrambler,6,Sunday,23,,,,0.0,0,12,0
-3262,Skull Mountain,0,Monday,2,,,,0.0,0,27,0
-3262,Skull Mountain,0,Monday,3,,,,0.0,0,35,0
+3262,Skull Mountain,0,Monday,2,,,,0.0,0,19,0
+3262,Skull Mountain,0,Monday,3,,,,0.0,0,31,0
 3262,Skull Mountain,0,Monday,4,,,,0.0,0,68,0
 3262,Skull Mountain,0,Monday,5,,,,0.0,0,17,0
 3262,Skull Mountain,0,Monday,6,,,,0.0,0,7,0
+3262,Skull Mountain,0,Monday,7,,,,0.0,0,5,0
+3262,Skull Mountain,0,Monday,8,,,,0.0,0,7,0
 3262,Skull Mountain,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3262,Skull Mountain,0,Monday,14,0.0,0.0,0,29.0,9,31,1
-3262,Skull Mountain,0,Monday,15,0.0,0.0,0,15.4,6,39,1
-3262,Skull Mountain,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3262,Skull Mountain,0,Monday,15,,,,0.0,0,30,0
+3262,Skull Mountain,0,Monday,16,,,,0.0,0,10,0
 3262,Skull Mountain,0,Monday,17,66.2,75.0,75,44.7,17,38,2
 3262,Skull Mountain,0,Monday,18,70.7,75.0,75,13.7,7,51,2
-3262,Skull Mountain,0,Monday,19,21.4,60.0,60,35.0,14,40,2
-3262,Skull Mountain,0,Monday,20,60.0,60.0,60,7.7,3,39,1
-3262,Skull Mountain,0,Monday,21,,,,0.0,0,30,0
-3262,Skull Mountain,0,Monday,22,,,,0.0,0,53,0
+3262,Skull Mountain,0,Monday,19,60.0,60.0,60,16.1,5,31,1
+3262,Skull Mountain,0,Monday,20,60.0,60.0,60,8.3,3,36,1
+3262,Skull Mountain,0,Monday,21,,,,0.0,0,28,0
+3262,Skull Mountain,0,Monday,22,,,,0.0,0,43,0
 3262,Skull Mountain,0,Monday,23,,,,0.0,0,22,0
 3262,Skull Mountain,1,Tuesday,0,,,,0.0,0,15,0
 3262,Skull Mountain,1,Tuesday,1,,,,0.0,0,14,0
@@ -5754,29 +5840,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3262,Skull Mountain,6,Sunday,13,0.0,0.0,0,74.3,52,70,7
 3262,Skull Mountain,6,Sunday,14,3.4,10.0,10,67.4,29,43,6
 3262,Skull Mountain,6,Sunday,15,9.1,30.0,30,80.0,44,55,6
-3262,Skull Mountain,6,Sunday,16,6.2,30.0,30,97.0,32,33,5
+3262,Skull Mountain,6,Sunday,16,6.4,10.0,30,97.8,44,45,6
 3262,Skull Mountain,6,Sunday,17,16.6,60.0,60,100.0,58,58,10
 3262,Skull Mountain,6,Sunday,18,15.2,45.0,60,100.0,51,51,9
 3262,Skull Mountain,6,Sunday,19,17.8,90.0,90,88.2,45,51,9
 3262,Skull Mountain,6,Sunday,20,17.8,45.0,90,69.8,44,63,10
-3262,Skull Mountain,6,Sunday,21,12.7,60.0,60,76.1,35,46,5
-3262,Skull Mountain,6,Sunday,22,1.7,10.0,10,9.8,6,61,3
+3262,Skull Mountain,6,Sunday,21,12.7,60.0,60,71.4,35,49,5
+3262,Skull Mountain,6,Sunday,22,1.7,10.0,10,8.6,6,70,3
 3262,Skull Mountain,6,Sunday,23,,,,0.0,0,12,0
-3281,Sky Zooma,0,Monday,2,,,,0.0,0,27,0
-3281,Sky Zooma,0,Monday,3,,,,0.0,0,35,0
+3281,Sky Zooma,0,Monday,2,,,,0.0,0,19,0
+3281,Sky Zooma,0,Monday,3,,,,0.0,0,31,0
 3281,Sky Zooma,0,Monday,4,,,,0.0,0,68,0
 3281,Sky Zooma,0,Monday,5,,,,0.0,0,17,0
 3281,Sky Zooma,0,Monday,6,,,,0.0,0,7,0
+3281,Sky Zooma,0,Monday,7,,,,0.0,0,5,0
+3281,Sky Zooma,0,Monday,8,,,,0.0,0,7,0
 3281,Sky Zooma,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3281,Sky Zooma,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3281,Sky Zooma,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3281,Sky Zooma,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3281,Sky Zooma,0,Monday,15,,,,0.0,0,30,0
+3281,Sky Zooma,0,Monday,16,,,,0.0,0,10,0
 3281,Sky Zooma,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3281,Sky Zooma,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3281,Sky Zooma,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3281,Sky Zooma,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3281,Sky Zooma,0,Monday,21,,,,0.0,0,30,0
-3281,Sky Zooma,0,Monday,22,,,,0.0,0,53,0
+3281,Sky Zooma,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3281,Sky Zooma,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3281,Sky Zooma,0,Monday,21,,,,0.0,0,28,0
+3281,Sky Zooma,0,Monday,22,,,,0.0,0,43,0
 3281,Sky Zooma,0,Monday,23,,,,0.0,0,22,0
 3281,Sky Zooma,1,Tuesday,0,,,,0.0,0,15,0
 3281,Sky Zooma,1,Tuesday,1,,,,0.0,0,14,0
@@ -5885,29 +5973,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3281,Sky Zooma,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3281,Sky Zooma,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 3281,Sky Zooma,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3281,Sky Zooma,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3281,Sky Zooma,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 3281,Sky Zooma,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3281,Sky Zooma,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3281,Sky Zooma,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 3281,Sky Zooma,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3281,Sky Zooma,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3281,Sky Zooma,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3281,Sky Zooma,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3281,Sky Zooma,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3281,Sky Zooma,6,Sunday,23,,,,0.0,0,12,0
-3263,SkyScreamer,0,Monday,2,,,,0.0,0,27,0
-3263,SkyScreamer,0,Monday,3,,,,0.0,0,35,0
+3263,SkyScreamer,0,Monday,2,,,,0.0,0,19,0
+3263,SkyScreamer,0,Monday,3,,,,0.0,0,31,0
 3263,SkyScreamer,0,Monday,4,,,,0.0,0,68,0
 3263,SkyScreamer,0,Monday,5,,,,0.0,0,17,0
 3263,SkyScreamer,0,Monday,6,,,,0.0,0,7,0
+3263,SkyScreamer,0,Monday,7,,,,0.0,0,5,0
+3263,SkyScreamer,0,Monday,8,,,,0.0,0,7,0
 3263,SkyScreamer,0,Monday,13,10.0,10.0,10,100.0,1,1,1
 3263,SkyScreamer,0,Monday,14,10.0,10.0,10,35.5,11,31,1
-3263,SkyScreamer,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3263,SkyScreamer,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3263,SkyScreamer,0,Monday,15,,,,0.0,0,30,0
+3263,SkyScreamer,0,Monday,16,,,,0.0,0,10,0
 3263,SkyScreamer,0,Monday,17,14.1,20.0,20,44.7,17,38,2
 3263,SkyScreamer,0,Monday,18,17.1,20.0,20,13.7,7,51,2
-3263,SkyScreamer,0,Monday,19,3.6,10.0,10,35.0,14,40,2
-3263,SkyScreamer,0,Monday,20,6.0,10.0,10,12.8,5,39,2
-3263,SkyScreamer,0,Monday,21,,,,0.0,0,30,0
-3263,SkyScreamer,0,Monday,22,,,,0.0,0,53,0
+3263,SkyScreamer,0,Monday,19,10.0,10.0,10,16.1,5,31,1
+3263,SkyScreamer,0,Monday,20,10.0,10.0,10,8.3,3,36,1
+3263,SkyScreamer,0,Monday,21,,,,0.0,0,28,0
+3263,SkyScreamer,0,Monday,22,,,,0.0,0,43,0
 3263,SkyScreamer,0,Monday,23,,,,0.0,0,22,0
 3263,SkyScreamer,1,Tuesday,0,,,,0.0,0,15,0
 3263,SkyScreamer,1,Tuesday,1,,,,0.0,0,14,0
@@ -6016,29 +6106,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3263,SkyScreamer,6,Sunday,13,6.2,20.0,30,80.0,56,70,8
 3263,SkyScreamer,6,Sunday,14,11.1,30.0,30,65.1,28,43,6
 3263,SkyScreamer,6,Sunday,15,5.9,15.0,50,100.0,55,55,7
-3263,SkyScreamer,6,Sunday,16,19.4,50.0,50,100.0,33,33,6
+3263,SkyScreamer,6,Sunday,16,14.2,50.0,50,100.0,45,45,7
 3263,SkyScreamer,6,Sunday,17,13.2,30.0,50,100.0,58,58,10
 3263,SkyScreamer,6,Sunday,18,21.9,50.0,50,100.0,51,51,9
 3263,SkyScreamer,6,Sunday,19,20.4,50.0,50,94.1,48,51,9
 3263,SkyScreamer,6,Sunday,20,20.7,45.0,50,69.8,44,63,10
-3263,SkyScreamer,6,Sunday,21,27.8,50.0,50,65.2,30,46,5
-3263,SkyScreamer,6,Sunday,22,30.8,50.0,50,9.8,6,61,3
+3263,SkyScreamer,6,Sunday,21,27.8,50.0,50,61.2,30,49,5
+3263,SkyScreamer,6,Sunday,22,30.8,50.0,50,8.6,6,70,3
 3263,SkyScreamer,6,Sunday,23,,,,0.0,0,12,0
-3282,Slingshot,0,Monday,2,,,,0.0,0,27,0
-3282,Slingshot,0,Monday,3,,,,0.0,0,35,0
+3282,Slingshot,0,Monday,2,,,,0.0,0,19,0
+3282,Slingshot,0,Monday,3,,,,0.0,0,31,0
 3282,Slingshot,0,Monday,4,,,,0.0,0,68,0
 3282,Slingshot,0,Monday,5,,,,0.0,0,17,0
 3282,Slingshot,0,Monday,6,,,,0.0,0,7,0
+3282,Slingshot,0,Monday,7,,,,0.0,0,5,0
+3282,Slingshot,0,Monday,8,,,,0.0,0,7,0
 3282,Slingshot,0,Monday,13,,,,0.0,0,1,0
 3282,Slingshot,0,Monday,14,,,,0.0,0,31,0
-3282,Slingshot,0,Monday,15,,,,0.0,0,39,0
-3282,Slingshot,0,Monday,16,,,,0.0,0,13,0
+3282,Slingshot,0,Monday,15,,,,0.0,0,30,0
+3282,Slingshot,0,Monday,16,,,,0.0,0,10,0
 3282,Slingshot,0,Monday,17,0.0,0.0,0,18.4,7,38,1
 3282,Slingshot,0,Monday,18,0.0,0.0,0,11.8,6,51,2
-3282,Slingshot,0,Monday,19,0.0,0.0,0,12.5,5,40,1
-3282,Slingshot,0,Monday,20,0.0,0.0,0,7.7,3,39,1
-3282,Slingshot,0,Monday,21,,,,0.0,0,30,0
-3282,Slingshot,0,Monday,22,,,,0.0,0,53,0
+3282,Slingshot,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3282,Slingshot,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3282,Slingshot,0,Monday,21,,,,0.0,0,28,0
+3282,Slingshot,0,Monday,22,,,,0.0,0,43,0
 3282,Slingshot,0,Monday,23,,,,0.0,0,22,0
 3282,Slingshot,1,Tuesday,0,,,,0.0,0,15,0
 3282,Slingshot,1,Tuesday,1,,,,0.0,0,14,0
@@ -6147,29 +6239,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3282,Slingshot,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 3282,Slingshot,6,Sunday,14,0.0,0.0,0,44.2,19,43,5
 3282,Slingshot,6,Sunday,15,0.0,0.0,0,74.5,41,55,5
-3282,Slingshot,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+3282,Slingshot,6,Sunday,16,0.0,0.0,0,73.3,33,45,6
 3282,Slingshot,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 3282,Slingshot,6,Sunday,18,0.0,0.0,0,84.3,43,51,8
 3282,Slingshot,6,Sunday,19,0.0,0.0,0,88.2,45,51,7
 3282,Slingshot,6,Sunday,20,0.0,0.0,0,66.7,42,63,9
-3282,Slingshot,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3282,Slingshot,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3282,Slingshot,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3282,Slingshot,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3282,Slingshot,6,Sunday,23,,,,0.0,0,12,0
-15789,Storm Chaser,0,Monday,2,,,,0.0,0,27,0
-15789,Storm Chaser,0,Monday,3,,,,0.0,0,35,0
+15789,Storm Chaser,0,Monday,2,,,,0.0,0,19,0
+15789,Storm Chaser,0,Monday,3,,,,0.0,0,31,0
 15789,Storm Chaser,0,Monday,4,,,,0.0,0,68,0
 15789,Storm Chaser,0,Monday,5,,,,0.0,0,17,0
 15789,Storm Chaser,0,Monday,6,,,,0.0,0,7,0
+15789,Storm Chaser,0,Monday,7,,,,0.0,0,5,0
+15789,Storm Chaser,0,Monday,8,,,,0.0,0,7,0
 15789,Storm Chaser,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 15789,Storm Chaser,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-15789,Storm Chaser,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-15789,Storm Chaser,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+15789,Storm Chaser,0,Monday,15,,,,0.0,0,30,0
+15789,Storm Chaser,0,Monday,16,,,,0.0,0,10,0
 15789,Storm Chaser,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 15789,Storm Chaser,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-15789,Storm Chaser,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-15789,Storm Chaser,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-15789,Storm Chaser,0,Monday,21,,,,0.0,0,30,0
-15789,Storm Chaser,0,Monday,22,,,,0.0,0,53,0
+15789,Storm Chaser,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+15789,Storm Chaser,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+15789,Storm Chaser,0,Monday,21,,,,0.0,0,28,0
+15789,Storm Chaser,0,Monday,22,,,,0.0,0,43,0
 15789,Storm Chaser,0,Monday,23,,,,0.0,0,22,0
 15789,Storm Chaser,1,Tuesday,0,,,,0.0,0,15,0
 15789,Storm Chaser,1,Tuesday,1,,,,0.0,0,14,0
@@ -6278,29 +6372,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 15789,Storm Chaser,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 15789,Storm Chaser,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 15789,Storm Chaser,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-15789,Storm Chaser,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+15789,Storm Chaser,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 15789,Storm Chaser,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 15789,Storm Chaser,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 15789,Storm Chaser,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 15789,Storm Chaser,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-15789,Storm Chaser,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-15789,Storm Chaser,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+15789,Storm Chaser,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+15789,Storm Chaser,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 15789,Storm Chaser,6,Sunday,23,,,,0.0,0,12,0
-3267,Super Round Up,0,Monday,2,,,,0.0,0,27,0
-3267,Super Round Up,0,Monday,3,,,,0.0,0,35,0
+3267,Super Round Up,0,Monday,2,,,,0.0,0,19,0
+3267,Super Round Up,0,Monday,3,,,,0.0,0,31,0
 3267,Super Round Up,0,Monday,4,,,,0.0,0,68,0
 3267,Super Round Up,0,Monday,5,,,,0.0,0,17,0
 3267,Super Round Up,0,Monday,6,,,,0.0,0,7,0
+3267,Super Round Up,0,Monday,7,,,,0.0,0,5,0
+3267,Super Round Up,0,Monday,8,,,,0.0,0,7,0
 3267,Super Round Up,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3267,Super Round Up,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3267,Super Round Up,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3267,Super Round Up,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3267,Super Round Up,0,Monday,15,,,,0.0,0,30,0
+3267,Super Round Up,0,Monday,16,,,,0.0,0,10,0
 3267,Super Round Up,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3267,Super Round Up,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3267,Super Round Up,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3267,Super Round Up,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3267,Super Round Up,0,Monday,21,,,,0.0,0,30,0
-3267,Super Round Up,0,Monday,22,,,,0.0,0,53,0
+3267,Super Round Up,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3267,Super Round Up,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3267,Super Round Up,0,Monday,21,,,,0.0,0,28,0
+3267,Super Round Up,0,Monday,22,,,,0.0,0,43,0
 3267,Super Round Up,0,Monday,23,,,,0.0,0,22,0
 3267,Super Round Up,1,Tuesday,0,,,,0.0,0,15,0
 3267,Super Round Up,1,Tuesday,1,,,,0.0,0,14,0
@@ -6409,29 +6505,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3267,Super Round Up,6,Sunday,13,0.0,0.0,0,60.0,42,70,6
 3267,Super Round Up,6,Sunday,14,0.0,0.0,0,62.8,27,43,5
 3267,Super Round Up,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-3267,Super Round Up,6,Sunday,16,0.0,0.0,0,72.7,24,33,5
+3267,Super Round Up,6,Sunday,16,0.0,0.0,0,80.0,36,45,6
 3267,Super Round Up,6,Sunday,17,0.0,0.0,0,94.8,55,58,9
 3267,Super Round Up,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 3267,Super Round Up,6,Sunday,19,0.0,0.0,0,78.4,40,51,8
 3267,Super Round Up,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-3267,Super Round Up,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3267,Super Round Up,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3267,Super Round Up,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3267,Super Round Up,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3267,Super Round Up,6,Sunday,23,,,,0.0,0,12,0
-3266,SUPERMAN™: Ultimate Flight,0,Monday,2,,,,0.0,0,27,0
-3266,SUPERMAN™: Ultimate Flight,0,Monday,3,,,,0.0,0,35,0
+3266,SUPERMAN™: Ultimate Flight,0,Monday,2,,,,0.0,0,19,0
+3266,SUPERMAN™: Ultimate Flight,0,Monday,3,,,,0.0,0,31,0
 3266,SUPERMAN™: Ultimate Flight,0,Monday,4,,,,0.0,0,68,0
 3266,SUPERMAN™: Ultimate Flight,0,Monday,5,,,,0.0,0,17,0
 3266,SUPERMAN™: Ultimate Flight,0,Monday,6,,,,0.0,0,7,0
+3266,SUPERMAN™: Ultimate Flight,0,Monday,7,,,,0.0,0,5,0
+3266,SUPERMAN™: Ultimate Flight,0,Monday,8,,,,0.0,0,7,0
 3266,SUPERMAN™: Ultimate Flight,0,Monday,13,,,,0.0,0,1,0
 3266,SUPERMAN™: Ultimate Flight,0,Monday,14,0.0,0.0,0,16.1,5,31,1
-3266,SUPERMAN™: Ultimate Flight,0,Monday,15,8.9,20.0,20,23.1,9,39,1
-3266,SUPERMAN™: Ultimate Flight,0,Monday,16,20.0,20.0,20,23.1,3,13,1
+3266,SUPERMAN™: Ultimate Flight,0,Monday,15,,,,0.0,0,30,0
+3266,SUPERMAN™: Ultimate Flight,0,Monday,16,,,,0.0,0,10,0
 3266,SUPERMAN™: Ultimate Flight,0,Monday,17,90.3,180.0,180,39.5,15,38,2
 3266,SUPERMAN™: Ultimate Flight,0,Monday,18,84.3,100.0,100,13.7,7,51,2
-3266,SUPERMAN™: Ultimate Flight,0,Monday,19,21.8,25.0,25,35.0,14,40,2
-3266,SUPERMAN™: Ultimate Flight,0,Monday,20,23.0,25.0,25,12.8,5,39,2
-3266,SUPERMAN™: Ultimate Flight,0,Monday,21,,,,0.0,0,30,0
-3266,SUPERMAN™: Ultimate Flight,0,Monday,22,,,,0.0,0,53,0
+3266,SUPERMAN™: Ultimate Flight,0,Monday,19,25.0,25.0,25,16.1,5,31,1
+3266,SUPERMAN™: Ultimate Flight,0,Monday,20,25.0,25.0,25,8.3,3,36,1
+3266,SUPERMAN™: Ultimate Flight,0,Monday,21,,,,0.0,0,28,0
+3266,SUPERMAN™: Ultimate Flight,0,Monday,22,,,,0.0,0,43,0
 3266,SUPERMAN™: Ultimate Flight,0,Monday,23,,,,0.0,0,22,0
 3266,SUPERMAN™: Ultimate Flight,1,Tuesday,0,,,,0.0,0,15,0
 3266,SUPERMAN™: Ultimate Flight,1,Tuesday,1,,,,0.0,0,14,0
@@ -6540,29 +6638,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,13,1.0,0.0,10,57.1,40,70,5
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,14,26.5,65.0,90,46.5,20,43,5
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,15,33.9,65.0,120,80.0,44,55,6
-3266,SUPERMAN™: Ultimate Flight,6,Sunday,16,52.2,120.0,120,69.7,23,33,4
+3266,SUPERMAN™: Ultimate Flight,6,Sunday,16,34.3,120.0,120,77.8,35,45,5
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,17,30.2,90.0,120,84.5,49,58,8
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,18,49.6,120.0,120,80.4,41,51,8
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,19,39.2,90.0,120,78.4,40,51,8
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,20,33.3,90.0,90,60.3,38,63,8
-3266,SUPERMAN™: Ultimate Flight,6,Sunday,21,29.4,75.0,75,76.1,35,46,5
-3266,SUPERMAN™: Ultimate Flight,6,Sunday,22,45.0,75.0,75,8.2,5,61,2
+3266,SUPERMAN™: Ultimate Flight,6,Sunday,21,29.4,75.0,75,71.4,35,49,5
+3266,SUPERMAN™: Ultimate Flight,6,Sunday,22,45.0,75.0,75,7.1,5,70,2
 3266,SUPERMAN™: Ultimate Flight,6,Sunday,23,,,,0.0,0,12,0
-3268,Tango,0,Monday,2,,,,0.0,0,27,0
-3268,Tango,0,Monday,3,,,,0.0,0,35,0
+3268,Tango,0,Monday,2,,,,0.0,0,19,0
+3268,Tango,0,Monday,3,,,,0.0,0,31,0
 3268,Tango,0,Monday,4,,,,0.0,0,68,0
 3268,Tango,0,Monday,5,,,,0.0,0,17,0
 3268,Tango,0,Monday,6,,,,0.0,0,7,0
+3268,Tango,0,Monday,7,,,,0.0,0,5,0
+3268,Tango,0,Monday,8,,,,0.0,0,7,0
 3268,Tango,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3268,Tango,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3268,Tango,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-3268,Tango,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+3268,Tango,0,Monday,15,,,,0.0,0,30,0
+3268,Tango,0,Monday,16,,,,0.0,0,10,0
 3268,Tango,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3268,Tango,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3268,Tango,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3268,Tango,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3268,Tango,0,Monday,21,,,,0.0,0,30,0
-3268,Tango,0,Monday,22,,,,0.0,0,53,0
+3268,Tango,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3268,Tango,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3268,Tango,0,Monday,21,,,,0.0,0,28,0
+3268,Tango,0,Monday,22,,,,0.0,0,43,0
 3268,Tango,0,Monday,23,,,,0.0,0,22,0
 3268,Tango,1,Tuesday,0,,,,0.0,0,15,0
 3268,Tango,1,Tuesday,1,,,,0.0,0,14,0
@@ -6671,13 +6771,13 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3268,Tango,6,Sunday,13,0.0,0.0,0,62.9,44,70,7
 3268,Tango,6,Sunday,14,0.0,0.0,0,41.9,18,43,4
 3268,Tango,6,Sunday,15,0.0,0.0,0,54.5,30,55,4
-3268,Tango,6,Sunday,16,0.0,0.0,0,97.0,32,33,5
+3268,Tango,6,Sunday,16,0.0,0.0,0,71.1,32,45,5
 3268,Tango,6,Sunday,17,0.0,0.0,0,84.5,49,58,9
 3268,Tango,6,Sunday,18,0.0,0.0,0,80.4,41,51,7
 3268,Tango,6,Sunday,19,0.0,0.0,0,88.2,45,51,7
 3268,Tango,6,Sunday,20,0.0,0.0,0,66.7,42,63,9
-3268,Tango,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-3268,Tango,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+3268,Tango,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+3268,Tango,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 3268,Tango,6,Sunday,23,,,,0.0,0,12,0
 4005,The Bloody Fountain,0,Monday,2,,,,0.0,0,10,0
 4005,The Bloody Fountain,0,Monday,3,,,,0.0,0,27,0
@@ -6685,6 +6785,8 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 4005,The Bloody Fountain,0,Monday,4,,,,0.0,0,45,0
 4005,The Bloody Fountain,0,Monday,5,,,,0.0,0,17,0
 4005,The Bloody Fountain,0,Monday,6,,,,0.0,0,7,0
+4005,The Bloody Fountain,0,Monday,7,,,,0.0,0,5,0
+4005,The Bloody Fountain,0,Monday,8,,,,0.0,0,7,0
 17765,The Bloody Fountain,0,Monday,14,,,,0.0,0,8,0
 4005,The Bloody Fountain,0,Monday,14,,,,0.0,0,3,0
 17765,The Bloody Fountain,0,Monday,15,,,,0.0,0,4,0
@@ -6833,7 +6935,7 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17765,The Bloody Fountain,6,Sunday,15,,,,0.0,0,10,0
 4005,The Bloody Fountain,6,Sunday,15,,,,0.0,0,30,0
 17765,The Bloody Fountain,6,Sunday,16,,,,0.0,0,2,0
-4005,The Bloody Fountain,6,Sunday,16,,,,0.0,0,22,0
+4005,The Bloody Fountain,6,Sunday,16,,,,0.0,0,34,0
 17765,The Bloody Fountain,6,Sunday,17,,,,0.0,0,4,0
 4005,The Bloody Fountain,6,Sunday,17,,,,0.0,0,46,0
 17765,The Bloody Fountain,6,Sunday,18,,,,0.0,0,8,0
@@ -6842,9 +6944,9 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 4005,The Bloody Fountain,6,Sunday,19,0.0,0.0,0,83.3,30,36,4
 17765,The Bloody Fountain,6,Sunday,20,0.0,0.0,0,100.0,8,8,1
 4005,The Bloody Fountain,6,Sunday,20,0.0,0.0,0,66.7,28,42,6
-4005,The Bloody Fountain,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
+4005,The Bloody Fountain,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
 17765,The Bloody Fountain,6,Sunday,22,,,,0.0,0,9,0
-4005,The Bloody Fountain,6,Sunday,22,0.0,0.0,0,11.6,5,43,2
+4005,The Bloody Fountain,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
 17765,The Bloody Fountain,6,Sunday,23,,,,0.0,0,3,0
 4005,The Bloody Fountain,6,Sunday,23,,,,0.0,0,5,0
 13926,The Conjuring Universe,0,Monday,2,,,,0.0,0,10,0
@@ -6853,6 +6955,8 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13926,The Conjuring Universe,0,Monday,4,,,,0.0,0,45,0
 13926,The Conjuring Universe,0,Monday,5,,,,0.0,0,17,0
 13926,The Conjuring Universe,0,Monday,6,,,,0.0,0,7,0
+13926,The Conjuring Universe,0,Monday,7,,,,0.0,0,5,0
+13926,The Conjuring Universe,0,Monday,8,,,,0.0,0,7,0
 17724,The Conjuring Universe,0,Monday,14,,,,0.0,0,8,0
 13926,The Conjuring Universe,0,Monday,14,,,,0.0,0,3,0
 17724,The Conjuring Universe,0,Monday,15,,,,0.0,0,4,0
@@ -7026,7 +7130,7 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17724,The Conjuring Universe,6,Sunday,15,,,,0.0,0,10,0
 13926,The Conjuring Universe,6,Sunday,15,,,,0.0,0,30,0
 17724,The Conjuring Universe,6,Sunday,16,,,,0.0,0,2,0
-13926,The Conjuring Universe,6,Sunday,16,,,,0.0,0,22,0
+13926,The Conjuring Universe,6,Sunday,16,,,,0.0,0,34,0
 17724,The Conjuring Universe,6,Sunday,17,,,,0.0,0,4,0
 13926,The Conjuring Universe,6,Sunday,17,,,,0.0,0,46,0
 17724,The Conjuring Universe,6,Sunday,18,0.0,0.0,0,75.0,6,8,1
@@ -7035,26 +7139,28 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 13926,The Conjuring Universe,6,Sunday,19,0.0,0.0,0,83.3,30,36,4
 17724,The Conjuring Universe,6,Sunday,20,0.0,0.0,0,100.0,8,8,1
 13926,The Conjuring Universe,6,Sunday,20,0.0,0.0,0,66.7,28,42,6
-13926,The Conjuring Universe,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
+13926,The Conjuring Universe,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
 17724,The Conjuring Universe,6,Sunday,22,,,,0.0,0,9,0
-13926,The Conjuring Universe,6,Sunday,22,0.0,0.0,0,11.6,5,43,2
+13926,The Conjuring Universe,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
 17724,The Conjuring Universe,6,Sunday,23,,,,0.0,0,3,0
 13926,The Conjuring Universe,6,Sunday,23,,,,0.0,0,5,0
-3271,THE DARK KNIGHT™ Coaster,0,Monday,2,,,,0.0,0,27,0
-3271,THE DARK KNIGHT™ Coaster,0,Monday,3,,,,0.0,0,35,0
+3271,THE DARK KNIGHT™ Coaster,0,Monday,2,,,,0.0,0,19,0
+3271,THE DARK KNIGHT™ Coaster,0,Monday,3,,,,0.0,0,31,0
 3271,THE DARK KNIGHT™ Coaster,0,Monday,4,,,,0.0,0,68,0
 3271,THE DARK KNIGHT™ Coaster,0,Monday,5,,,,0.0,0,17,0
 3271,THE DARK KNIGHT™ Coaster,0,Monday,6,,,,0.0,0,7,0
+3271,THE DARK KNIGHT™ Coaster,0,Monday,7,,,,0.0,0,5,0
+3271,THE DARK KNIGHT™ Coaster,0,Monday,8,,,,0.0,0,7,0
 3271,THE DARK KNIGHT™ Coaster,0,Monday,13,15.0,15.0,15,100.0,1,1,1
 3271,THE DARK KNIGHT™ Coaster,0,Monday,14,23.2,60.0,60,35.5,11,31,1
-3271,THE DARK KNIGHT™ Coaster,0,Monday,15,15.0,15.0,15,23.1,9,39,1
-3271,THE DARK KNIGHT™ Coaster,0,Monday,16,15.0,15.0,15,7.7,1,13,1
+3271,THE DARK KNIGHT™ Coaster,0,Monday,15,,,,0.0,0,30,0
+3271,THE DARK KNIGHT™ Coaster,0,Monday,16,,,,0.0,0,10,0
 3271,THE DARK KNIGHT™ Coaster,0,Monday,17,34.4,45.0,45,44.7,17,38,2
 3271,THE DARK KNIGHT™ Coaster,0,Monday,18,27.1,30.0,30,13.7,7,51,2
-3271,THE DARK KNIGHT™ Coaster,0,Monday,19,13.2,15.0,15,35.0,14,40,2
-3271,THE DARK KNIGHT™ Coaster,0,Monday,20,12.0,15.0,15,12.8,5,39,2
-3271,THE DARK KNIGHT™ Coaster,0,Monday,21,,,,0.0,0,30,0
-3271,THE DARK KNIGHT™ Coaster,0,Monday,22,,,,0.0,0,53,0
+3271,THE DARK KNIGHT™ Coaster,0,Monday,19,10.0,10.0,10,16.1,5,31,1
+3271,THE DARK KNIGHT™ Coaster,0,Monday,20,10.0,10.0,10,8.3,3,36,1
+3271,THE DARK KNIGHT™ Coaster,0,Monday,21,,,,0.0,0,28,0
+3271,THE DARK KNIGHT™ Coaster,0,Monday,22,,,,0.0,0,43,0
 3271,THE DARK KNIGHT™ Coaster,0,Monday,23,,,,0.0,0,22,0
 3271,THE DARK KNIGHT™ Coaster,1,Tuesday,0,,,,0.0,0,15,0
 3271,THE DARK KNIGHT™ Coaster,1,Tuesday,1,,,,0.0,0,14,0
@@ -7163,29 +7269,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,13,2.9,5.0,60,82.9,58,70,8
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,14,27.1,45.0,45,39.5,17,43,4
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,15,12.5,45.0,60,96.4,53,55,6
-3271,THE DARK KNIGHT™ Coaster,6,Sunday,16,21.4,60.0,60,100.0,33,33,6
+3271,THE DARK KNIGHT™ Coaster,6,Sunday,16,16.0,60.0,60,97.8,44,45,7
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,17,10.2,45.0,60,91.4,53,58,10
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,18,23.7,60.0,60,98.0,50,51,9
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,19,23.0,60.0,60,90.2,46,51,9
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,20,17.0,60.0,60,69.8,44,63,10
-3271,THE DARK KNIGHT™ Coaster,6,Sunday,21,10.0,15.0,60,67.4,31,46,5
-3271,THE DARK KNIGHT™ Coaster,6,Sunday,22,30.8,60.0,60,9.8,6,61,3
+3271,THE DARK KNIGHT™ Coaster,6,Sunday,21,10.0,15.0,60,63.3,31,49,5
+3271,THE DARK KNIGHT™ Coaster,6,Sunday,22,30.8,60.0,60,8.6,6,70,3
 3271,THE DARK KNIGHT™ Coaster,6,Sunday,23,,,,0.0,0,12,0
-14537,THE FLASH™: Vertical Velocity,0,Monday,2,,,,0.0,0,27,0
-14537,THE FLASH™: Vertical Velocity,0,Monday,3,,,,0.0,0,35,0
+14537,THE FLASH™: Vertical Velocity,0,Monday,2,,,,0.0,0,19,0
+14537,THE FLASH™: Vertical Velocity,0,Monday,3,,,,0.0,0,31,0
 14537,THE FLASH™: Vertical Velocity,0,Monday,4,,,,0.0,0,68,0
 14537,THE FLASH™: Vertical Velocity,0,Monday,5,,,,0.0,0,17,0
 14537,THE FLASH™: Vertical Velocity,0,Monday,6,,,,0.0,0,7,0
+14537,THE FLASH™: Vertical Velocity,0,Monday,7,,,,0.0,0,5,0
+14537,THE FLASH™: Vertical Velocity,0,Monday,8,,,,0.0,0,7,0
 14537,THE FLASH™: Vertical Velocity,0,Monday,13,120.0,120.0,120,100.0,1,1,1
 14537,THE FLASH™: Vertical Velocity,0,Monday,14,120.0,120.0,120,35.5,11,31,1
-14537,THE FLASH™: Vertical Velocity,0,Monday,15,20.0,20.0,20,23.1,9,39,1
-14537,THE FLASH™: Vertical Velocity,0,Monday,16,20.0,20.0,20,23.1,3,13,1
+14537,THE FLASH™: Vertical Velocity,0,Monday,15,,,,0.0,0,30,0
+14537,THE FLASH™: Vertical Velocity,0,Monday,16,,,,0.0,0,10,0
 14537,THE FLASH™: Vertical Velocity,0,Monday,17,62.6,75.0,75,44.7,17,38,2
 14537,THE FLASH™: Vertical Velocity,0,Monday,18,53.6,75.0,75,13.7,7,51,2
-14537,THE FLASH™: Vertical Velocity,0,Monday,19,46.1,75.0,75,35.0,14,40,2
-14537,THE FLASH™: Vertical Velocity,0,Monday,20,57.0,75.0,75,12.8,5,39,2
-14537,THE FLASH™: Vertical Velocity,0,Monday,21,,,,0.0,0,30,0
-14537,THE FLASH™: Vertical Velocity,0,Monday,22,,,,0.0,0,53,0
+14537,THE FLASH™: Vertical Velocity,0,Monday,19,75.0,75.0,75,16.1,5,31,1
+14537,THE FLASH™: Vertical Velocity,0,Monday,20,75.0,75.0,75,8.3,3,36,1
+14537,THE FLASH™: Vertical Velocity,0,Monday,21,,,,0.0,0,28,0
+14537,THE FLASH™: Vertical Velocity,0,Monday,22,,,,0.0,0,43,0
 14537,THE FLASH™: Vertical Velocity,0,Monday,23,,,,0.0,0,22,0
 14537,THE FLASH™: Vertical Velocity,1,Tuesday,0,,,,0.0,0,15,0
 14537,THE FLASH™: Vertical Velocity,1,Tuesday,1,,,,0.0,0,14,0
@@ -7294,29 +7402,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 14537,THE FLASH™: Vertical Velocity,6,Sunday,13,22.5,60.0,75,85.7,60,70,8
 14537,THE FLASH™: Vertical Velocity,6,Sunday,14,39.8,75.0,75,67.4,29,43,6
 14537,THE FLASH™: Vertical Velocity,6,Sunday,15,28.8,60.0,90,100.0,55,55,7
-14537,THE FLASH™: Vertical Velocity,6,Sunday,16,33.0,90.0,90,100.0,33,33,6
+14537,THE FLASH™: Vertical Velocity,6,Sunday,16,27.9,90.0,90,100.0,45,45,7
 14537,THE FLASH™: Vertical Velocity,6,Sunday,17,47.2,120.0,120,98.3,57,58,9
 14537,THE FLASH™: Vertical Velocity,6,Sunday,18,54.0,120.0,120,92.2,47,51,9
 14537,THE FLASH™: Vertical Velocity,6,Sunday,19,48.9,120.0,120,94.1,48,51,9
 14537,THE FLASH™: Vertical Velocity,6,Sunday,20,48.4,120.0,120,69.8,44,63,10
-14537,THE FLASH™: Vertical Velocity,6,Sunday,21,54.4,90.0,90,76.1,35,46,5
-14537,THE FLASH™: Vertical Velocity,6,Sunday,22,45.0,90.0,90,9.8,6,61,3
+14537,THE FLASH™: Vertical Velocity,6,Sunday,21,54.4,90.0,90,71.4,35,49,5
+14537,THE FLASH™: Vertical Velocity,6,Sunday,22,45.0,90.0,90,8.6,6,70,3
 14537,THE FLASH™: Vertical Velocity,6,Sunday,23,,,,0.0,0,12,0
-3288,THE JOKER™,0,Monday,2,,,,0.0,0,27,0
-3288,THE JOKER™,0,Monday,3,,,,0.0,0,35,0
+3288,THE JOKER™,0,Monday,2,,,,0.0,0,19,0
+3288,THE JOKER™,0,Monday,3,,,,0.0,0,31,0
 3288,THE JOKER™,0,Monday,4,,,,0.0,0,68,0
 3288,THE JOKER™,0,Monday,5,,,,0.0,0,17,0
 3288,THE JOKER™,0,Monday,6,,,,0.0,0,7,0
+3288,THE JOKER™,0,Monday,7,,,,0.0,0,5,0
+3288,THE JOKER™,0,Monday,8,,,,0.0,0,7,0
 3288,THE JOKER™,0,Monday,13,45.0,45.0,45,100.0,1,1,1
 3288,THE JOKER™,0,Monday,14,45.0,45.0,45,35.5,11,31,1
-3288,THE JOKER™,0,Monday,15,10.0,10.0,10,23.1,9,39,1
-3288,THE JOKER™,0,Monday,16,10.0,10.0,10,23.1,3,13,1
+3288,THE JOKER™,0,Monday,15,,,,0.0,0,30,0
+3288,THE JOKER™,0,Monday,16,,,,0.0,0,10,0
 3288,THE JOKER™,0,Monday,17,32.6,45.0,45,44.7,17,38,2
 3288,THE JOKER™,0,Monday,18,23.6,45.0,45,13.7,7,51,2
-3288,THE JOKER™,0,Monday,19,4.2,20.0,20,30.0,12,40,2
-3288,THE JOKER™,0,Monday,20,6.0,10.0,10,12.8,5,39,2
-3288,THE JOKER™,0,Monday,21,,,,0.0,0,30,0
-3288,THE JOKER™,0,Monday,22,,,,0.0,0,53,0
+3288,THE JOKER™,0,Monday,19,16.7,20.0,20,9.7,3,31,1
+3288,THE JOKER™,0,Monday,20,10.0,10.0,10,8.3,3,36,1
+3288,THE JOKER™,0,Monday,21,,,,0.0,0,28,0
+3288,THE JOKER™,0,Monday,22,,,,0.0,0,43,0
 3288,THE JOKER™,0,Monday,23,,,,0.0,0,22,0
 3288,THE JOKER™,1,Tuesday,0,,,,0.0,0,15,0
 3288,THE JOKER™,1,Tuesday,1,,,,0.0,0,14,0
@@ -7425,19 +7535,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3288,THE JOKER™,6,Sunday,13,17.0,45.0,45,70.0,49,70,7
 3288,THE JOKER™,6,Sunday,14,25.0,60.0,60,60.5,26,43,5
 3288,THE JOKER™,6,Sunday,15,20.8,45.0,50,96.4,53,55,6
-3288,THE JOKER™,6,Sunday,16,19.9,50.0,60,100.0,33,33,6
+3288,THE JOKER™,6,Sunday,16,14.6,50.0,60,100.0,45,45,7
 3288,THE JOKER™,6,Sunday,17,23.6,60.0,80,84.5,49,58,9
 3288,THE JOKER™,6,Sunday,18,30.0,80.0,80,94.1,48,51,8
 3288,THE JOKER™,6,Sunday,19,16.4,50.0,65,92.2,47,51,9
 3288,THE JOKER™,6,Sunday,20,15.0,40.0,67,69.8,44,63,10
-3288,THE JOKER™,6,Sunday,21,11.9,30.0,45,76.1,35,46,5
-3288,THE JOKER™,6,Sunday,22,23.3,45.0,45,9.8,6,61,3
+3288,THE JOKER™,6,Sunday,21,11.9,30.0,45,71.4,35,49,5
+3288,THE JOKER™,6,Sunday,22,23.3,45.0,45,8.6,6,70,3
 3288,THE JOKER™,6,Sunday,23,,,,0.0,0,12,0
 17725,The Witch's Reflection,0,Monday,2,,,,0.0,0,10,0
 17725,The Witch's Reflection,0,Monday,3,,,,0.0,0,27,0
 17725,The Witch's Reflection,0,Monday,4,,,,0.0,0,57,0
 17725,The Witch's Reflection,0,Monday,5,,,,0.0,0,17,0
 17725,The Witch's Reflection,0,Monday,6,,,,0.0,0,7,0
+17725,The Witch's Reflection,0,Monday,7,,,,0.0,0,5,0
+17725,The Witch's Reflection,0,Monday,8,,,,0.0,0,7,0
 17725,The Witch's Reflection,0,Monday,14,,,,0.0,0,11,0
 17725,The Witch's Reflection,0,Monday,15,,,,0.0,0,27,0
 17725,The Witch's Reflection,0,Monday,16,,,,0.0,0,10,0
@@ -7550,29 +7662,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17725,The Witch's Reflection,6,Sunday,13,,,,0.0,0,60,0
 17725,The Witch's Reflection,6,Sunday,14,,,,0.0,0,33,0
 17725,The Witch's Reflection,6,Sunday,15,,,,0.0,0,40,0
-17725,The Witch's Reflection,6,Sunday,16,,,,0.0,0,24,0
+17725,The Witch's Reflection,6,Sunday,16,,,,0.0,0,36,0
 17725,The Witch's Reflection,6,Sunday,17,,,,0.0,0,50,0
 17725,The Witch's Reflection,6,Sunday,18,0.0,0.0,0,22.9,8,35,1
 17725,The Witch's Reflection,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17725,The Witch's Reflection,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17725,The Witch's Reflection,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17725,The Witch's Reflection,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17725,The Witch's Reflection,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17725,The Witch's Reflection,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17725,The Witch's Reflection,6,Sunday,23,,,,0.0,0,8,0
-15594,Tree Top Hopper,0,Monday,2,,,,0.0,0,27,0
-15594,Tree Top Hopper,0,Monday,3,,,,0.0,0,35,0
+15594,Tree Top Hopper,0,Monday,2,,,,0.0,0,19,0
+15594,Tree Top Hopper,0,Monday,3,,,,0.0,0,31,0
 15594,Tree Top Hopper,0,Monday,4,,,,0.0,0,68,0
 15594,Tree Top Hopper,0,Monday,5,,,,0.0,0,17,0
 15594,Tree Top Hopper,0,Monday,6,,,,0.0,0,7,0
+15594,Tree Top Hopper,0,Monday,7,,,,0.0,0,5,0
+15594,Tree Top Hopper,0,Monday,8,,,,0.0,0,7,0
 15594,Tree Top Hopper,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 15594,Tree Top Hopper,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-15594,Tree Top Hopper,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-15594,Tree Top Hopper,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+15594,Tree Top Hopper,0,Monday,15,,,,0.0,0,30,0
+15594,Tree Top Hopper,0,Monday,16,,,,0.0,0,10,0
 15594,Tree Top Hopper,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 15594,Tree Top Hopper,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-15594,Tree Top Hopper,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-15594,Tree Top Hopper,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-15594,Tree Top Hopper,0,Monday,21,,,,0.0,0,30,0
-15594,Tree Top Hopper,0,Monday,22,,,,0.0,0,53,0
+15594,Tree Top Hopper,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+15594,Tree Top Hopper,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+15594,Tree Top Hopper,0,Monday,21,,,,0.0,0,28,0
+15594,Tree Top Hopper,0,Monday,22,,,,0.0,0,43,0
 15594,Tree Top Hopper,0,Monday,23,,,,0.0,0,22,0
 15594,Tree Top Hopper,1,Tuesday,0,,,,0.0,0,15,0
 15594,Tree Top Hopper,1,Tuesday,1,,,,0.0,0,14,0
@@ -7681,19 +7795,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 15594,Tree Top Hopper,6,Sunday,13,0.0,0.0,0,85.7,60,70,8
 15594,Tree Top Hopper,6,Sunday,14,0.0,0.0,0,67.4,29,43,6
 15594,Tree Top Hopper,6,Sunday,15,0.0,0.0,0,100.0,55,55,7
-15594,Tree Top Hopper,6,Sunday,16,0.0,0.0,0,100.0,33,33,6
+15594,Tree Top Hopper,6,Sunday,16,0.0,0.0,0,100.0,45,45,7
 15594,Tree Top Hopper,6,Sunday,17,0.0,0.0,0,100.0,58,58,10
 15594,Tree Top Hopper,6,Sunday,18,0.0,0.0,0,100.0,51,51,9
 15594,Tree Top Hopper,6,Sunday,19,0.0,0.0,0,94.1,48,51,9
 15594,Tree Top Hopper,6,Sunday,20,0.0,0.0,0,69.8,44,63,10
-15594,Tree Top Hopper,6,Sunday,21,0.0,0.0,0,76.1,35,46,5
-15594,Tree Top Hopper,6,Sunday,22,0.0,0.0,0,9.8,6,61,3
+15594,Tree Top Hopper,6,Sunday,21,0.0,0.0,0,71.4,35,49,5
+15594,Tree Top Hopper,6,Sunday,22,0.0,0.0,0,8.6,6,70,3
 15594,Tree Top Hopper,6,Sunday,23,,,,0.0,0,12,0
 17720,Trick or Treatin' with Boo,0,Monday,2,,,,0.0,0,10,0
 17720,Trick or Treatin' with Boo,0,Monday,3,,,,0.0,0,27,0
 17720,Trick or Treatin' with Boo,0,Monday,4,,,,0.0,0,57,0
 17720,Trick or Treatin' with Boo,0,Monday,5,,,,0.0,0,17,0
 17720,Trick or Treatin' with Boo,0,Monday,6,,,,0.0,0,7,0
+17720,Trick or Treatin' with Boo,0,Monday,7,,,,0.0,0,5,0
+17720,Trick or Treatin' with Boo,0,Monday,8,,,,0.0,0,7,0
 17720,Trick or Treatin' with Boo,0,Monday,14,,,,0.0,0,11,0
 17720,Trick or Treatin' with Boo,0,Monday,15,,,,0.0,0,27,0
 17720,Trick or Treatin' with Boo,0,Monday,16,,,,0.0,0,10,0
@@ -7806,19 +7922,21 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17720,Trick or Treatin' with Boo,6,Sunday,13,0.0,0.0,0,33.3,20,60,2
 17720,Trick or Treatin' with Boo,6,Sunday,14,0.0,0.0,0,6.1,2,33,1
 17720,Trick or Treatin' with Boo,6,Sunday,15,0.0,0.0,0,20.0,8,40,1
-17720,Trick or Treatin' with Boo,6,Sunday,16,0.0,0.0,0,16.7,4,24,1
+17720,Trick or Treatin' with Boo,6,Sunday,16,0.0,0.0,0,11.1,4,36,1
 17720,Trick or Treatin' with Boo,6,Sunday,17,,,,0.0,0,50,0
 17720,Trick or Treatin' with Boo,6,Sunday,18,,,,0.0,0,35,0
 17720,Trick or Treatin' with Boo,6,Sunday,19,0.0,0.0,0,75.0,30,40,4
 17720,Trick or Treatin' with Boo,6,Sunday,20,0.0,0.0,0,46.0,23,50,5
-17720,Trick or Treatin' with Boo,6,Sunday,21,0.0,0.0,0,48.6,17,35,3
-17720,Trick or Treatin' with Boo,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17720,Trick or Treatin' with Boo,6,Sunday,21,0.0,0.0,0,44.7,17,38,3
+17720,Trick or Treatin' with Boo,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17720,Trick or Treatin' with Boo,6,Sunday,23,,,,0.0,0,8,0
 17773,Twisted Holidays,0,Monday,2,,,,0.0,0,10,0
 17773,Twisted Holidays,0,Monday,3,,,,0.0,0,27,0
 17773,Twisted Holidays,0,Monday,4,,,,0.0,0,57,0
 17773,Twisted Holidays,0,Monday,5,,,,0.0,0,17,0
 17773,Twisted Holidays,0,Monday,6,,,,0.0,0,7,0
+17773,Twisted Holidays,0,Monday,7,,,,0.0,0,5,0
+17773,Twisted Holidays,0,Monday,8,,,,0.0,0,7,0
 17773,Twisted Holidays,0,Monday,14,,,,0.0,0,11,0
 17773,Twisted Holidays,0,Monday,15,,,,0.0,0,27,0
 17773,Twisted Holidays,0,Monday,16,,,,0.0,0,10,0
@@ -7929,29 +8047,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17773,Twisted Holidays,6,Sunday,13,,,,0.0,0,60,0
 17773,Twisted Holidays,6,Sunday,14,,,,0.0,0,33,0
 17773,Twisted Holidays,6,Sunday,15,,,,0.0,0,40,0
-17773,Twisted Holidays,6,Sunday,16,,,,0.0,0,24,0
+17773,Twisted Holidays,6,Sunday,16,,,,0.0,0,36,0
 17773,Twisted Holidays,6,Sunday,17,,,,0.0,0,50,0
 17773,Twisted Holidays,6,Sunday,18,0.0,0.0,0,22.9,8,35,1
 17773,Twisted Holidays,6,Sunday,19,0.0,0.0,0,85.0,34,40,5
 17773,Twisted Holidays,6,Sunday,20,0.0,0.0,0,72.0,36,50,7
-17773,Twisted Holidays,6,Sunday,21,0.0,0.0,0,68.6,24,35,4
-17773,Twisted Holidays,6,Sunday,22,0.0,0.0,0,9.6,5,52,2
+17773,Twisted Holidays,6,Sunday,21,0.0,0.0,0,63.2,24,38,4
+17773,Twisted Holidays,6,Sunday,22,0.0,0.0,0,8.2,5,61,2
 17773,Twisted Holidays,6,Sunday,23,,,,0.0,0,8,0
-17428,Wave Swinger,0,Monday,2,,,,0.0,0,27,0
-17428,Wave Swinger,0,Monday,3,,,,0.0,0,35,0
+17428,Wave Swinger,0,Monday,2,,,,0.0,0,19,0
+17428,Wave Swinger,0,Monday,3,,,,0.0,0,31,0
 17428,Wave Swinger,0,Monday,4,,,,0.0,0,68,0
 17428,Wave Swinger,0,Monday,5,,,,0.0,0,17,0
 17428,Wave Swinger,0,Monday,6,,,,0.0,0,7,0
+17428,Wave Swinger,0,Monday,7,,,,0.0,0,5,0
+17428,Wave Swinger,0,Monday,8,,,,0.0,0,7,0
 17428,Wave Swinger,0,Monday,13,,,,0.0,0,1,0
 17428,Wave Swinger,0,Monday,14,,,,0.0,0,31,0
-17428,Wave Swinger,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-17428,Wave Swinger,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+17428,Wave Swinger,0,Monday,15,,,,0.0,0,30,0
+17428,Wave Swinger,0,Monday,16,,,,0.0,0,10,0
 17428,Wave Swinger,0,Monday,17,,,,0.0,0,38,0
 17428,Wave Swinger,0,Monday,18,,,,0.0,0,51,0
-17428,Wave Swinger,0,Monday,19,0.0,0.0,0,22.5,9,40,1
-17428,Wave Swinger,0,Monday,20,0.0,0.0,0,5.1,2,39,1
-17428,Wave Swinger,0,Monday,21,,,,0.0,0,30,0
-17428,Wave Swinger,0,Monday,22,,,,0.0,0,53,0
+17428,Wave Swinger,0,Monday,19,,,,0.0,0,31,0
+17428,Wave Swinger,0,Monday,20,,,,0.0,0,36,0
+17428,Wave Swinger,0,Monday,21,,,,0.0,0,28,0
+17428,Wave Swinger,0,Monday,22,,,,0.0,0,43,0
 17428,Wave Swinger,0,Monday,23,,,,0.0,0,22,0
 17428,Wave Swinger,1,Tuesday,0,,,,0.0,0,15,0
 17428,Wave Swinger,1,Tuesday,1,,,,0.0,0,14,0
@@ -8060,29 +8180,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 17428,Wave Swinger,6,Sunday,13,0.0,0.0,0,18.6,13,70,2
 17428,Wave Swinger,6,Sunday,14,0.0,0.0,0,48.8,21,43,3
 17428,Wave Swinger,6,Sunday,15,0.0,0.0,0,32.7,18,55,3
-17428,Wave Swinger,6,Sunday,16,0.0,0.0,0,51.5,17,33,2
+17428,Wave Swinger,6,Sunday,16,0.0,0.0,0,64.4,29,45,3
 17428,Wave Swinger,6,Sunday,17,0.0,0.0,0,41.4,24,58,4
 17428,Wave Swinger,6,Sunday,18,0.0,0.0,0,43.1,22,51,4
 17428,Wave Swinger,6,Sunday,19,0.0,0.0,0,41.2,21,51,4
 17428,Wave Swinger,6,Sunday,20,0.0,0.0,0,20.6,13,63,4
-17428,Wave Swinger,6,Sunday,21,0.0,0.0,0,45.7,21,46,3
-17428,Wave Swinger,6,Sunday,22,0.0,0.0,0,4.9,3,61,2
+17428,Wave Swinger,6,Sunday,21,0.0,0.0,0,42.9,21,49,3
+17428,Wave Swinger,6,Sunday,22,0.0,0.0,0,4.3,3,70,2
 17428,Wave Swinger,6,Sunday,23,,,,0.0,0,12,0
-3273,Wile E. Coyote Canyon Blaster,0,Monday,2,,,,0.0,0,27,0
-3273,Wile E. Coyote Canyon Blaster,0,Monday,3,,,,0.0,0,35,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,2,,,,0.0,0,19,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,3,,,,0.0,0,31,0
 3273,Wile E. Coyote Canyon Blaster,0,Monday,4,,,,0.0,0,68,0
 3273,Wile E. Coyote Canyon Blaster,0,Monday,5,,,,0.0,0,17,0
 3273,Wile E. Coyote Canyon Blaster,0,Monday,6,,,,0.0,0,7,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,7,,,,0.0,0,5,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,8,,,,0.0,0,7,0
 3273,Wile E. Coyote Canyon Blaster,0,Monday,13,0.0,0.0,0,100.0,1,1,1
 3273,Wile E. Coyote Canyon Blaster,0,Monday,14,0.0,0.0,0,35.5,11,31,1
-3273,Wile E. Coyote Canyon Blaster,0,Monday,15,,,,0.0,0,39,0
-3273,Wile E. Coyote Canyon Blaster,0,Monday,16,,,,0.0,0,13,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,15,,,,0.0,0,30,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,16,,,,0.0,0,10,0
 3273,Wile E. Coyote Canyon Blaster,0,Monday,17,0.0,0.0,0,44.7,17,38,2
 3273,Wile E. Coyote Canyon Blaster,0,Monday,18,0.0,0.0,0,13.7,7,51,2
-3273,Wile E. Coyote Canyon Blaster,0,Monday,19,0.0,0.0,0,35.0,14,40,2
-3273,Wile E. Coyote Canyon Blaster,0,Monday,20,0.0,0.0,0,12.8,5,39,2
-3273,Wile E. Coyote Canyon Blaster,0,Monday,21,,,,0.0,0,30,0
-3273,Wile E. Coyote Canyon Blaster,0,Monday,22,,,,0.0,0,53,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,19,0.0,0.0,0,16.1,5,31,1
+3273,Wile E. Coyote Canyon Blaster,0,Monday,20,0.0,0.0,0,8.3,3,36,1
+3273,Wile E. Coyote Canyon Blaster,0,Monday,21,,,,0.0,0,28,0
+3273,Wile E. Coyote Canyon Blaster,0,Monday,22,,,,0.0,0,43,0
 3273,Wile E. Coyote Canyon Blaster,0,Monday,23,,,,0.0,0,22,0
 3273,Wile E. Coyote Canyon Blaster,1,Tuesday,0,,,,0.0,0,15,0
 3273,Wile E. Coyote Canyon Blaster,1,Tuesday,1,,,,0.0,0,14,0
@@ -8191,29 +8313,31 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,13,0.0,0.0,0,41.4,29,70,5
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,14,0.0,0.0,0,37.2,16,43,3
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,15,0.0,0.0,0,74.5,41,55,5
-3273,Wile E. Coyote Canyon Blaster,6,Sunday,16,0.0,0.0,0,72.7,24,33,5
+3273,Wile E. Coyote Canyon Blaster,6,Sunday,16,0.0,0.0,0,53.3,24,45,5
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,17,0.0,0.0,0,62.1,36,58,7
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,18,0.0,0.0,0,52.9,27,51,6
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,19,0.0,0.0,0,41.2,21,51,3
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,20,0.0,0.0,0,12.7,8,63,3
-3273,Wile E. Coyote Canyon Blaster,6,Sunday,21,0.0,0.0,0,30.4,14,46,2
-3273,Wile E. Coyote Canyon Blaster,6,Sunday,22,0.0,0.0,0,4.9,3,61,2
+3273,Wile E. Coyote Canyon Blaster,6,Sunday,21,0.0,0.0,0,28.6,14,49,2
+3273,Wile E. Coyote Canyon Blaster,6,Sunday,22,0.0,0.0,0,4.3,3,70,2
 3273,Wile E. Coyote Canyon Blaster,6,Sunday,23,,,,0.0,0,12,0
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,2,,,,0.0,0,27,0
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,3,,,,0.0,0,35,0
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,2,,,,0.0,0,19,0
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,3,,,,0.0,0,31,0
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,4,,,,0.0,0,68,0
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,5,,,,0.0,0,17,0
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,6,,,,0.0,0,7,0
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,7,,,,0.0,0,5,0
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,8,,,,0.0,0,7,0
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,13,30.0,30.0,30,100.0,1,1,1
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,14,30.0,30.0,30,35.5,11,31,1
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,15,0.0,0.0,0,23.1,9,39,1
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,16,0.0,0.0,0,23.1,3,13,1
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,15,,,,0.0,0,30,0
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,16,,,,0.0,0,10,0
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,17,47.6,60.0,60,44.7,17,38,2
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,18,38.6,60.0,60,13.7,7,51,2
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,19,21.4,60.0,60,35.0,14,40,2
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,20,36.0,60.0,60,12.8,5,39,2
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,21,,,,0.0,0,30,0
-6371,WONDER WOMAN™ Lasso of Truth,0,Monday,22,,,,0.0,0,53,0
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,19,60.0,60.0,60,16.1,5,31,1
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,20,60.0,60.0,60,8.3,3,36,1
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,21,,,,0.0,0,28,0
+6371,WONDER WOMAN™ Lasso of Truth,0,Monday,22,,,,0.0,0,43,0
 6371,WONDER WOMAN™ Lasso of Truth,0,Monday,23,,,,0.0,0,22,0
 6371,WONDER WOMAN™ Lasso of Truth,1,Tuesday,0,,,,0.0,0,15,0
 6371,WONDER WOMAN™ Lasso of Truth,1,Tuesday,1,,,,0.0,0,14,0
@@ -8322,11 +8446,11 @@ ride_id,ride_name,day_of_week,dow_name,hour_local,avg_wait_open,p90_wait_open,ma
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,13,9.8,30.0,60,75.7,53,70,8
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,14,23.0,60.0,60,46.5,20,43,5
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,15,18.4,60.0,90,92.7,51,55,7
-6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,16,29.7,90.0,90,100.0,33,33,6
+6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,16,24.5,90.0,90,88.9,40,45,7
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,17,23.2,45.0,90,100.0,58,58,10
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,18,41.2,90.0,90,90.2,46,51,9
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,19,35.1,90.0,90,92.2,47,51,9
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,20,33.3,90.0,90,55.6,35,63,9
-6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,21,25.6,60.0,60,58.7,27,46,5
-6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,22,32.5,60.0,60,9.8,6,61,3
+6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,21,25.6,60.0,60,55.1,27,49,5
+6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,22,32.5,60.0,60,8.6,6,70,3
 6371,WONDER WOMAN™ Lasso of Truth,6,Sunday,23,,,,0.0,0,12,0
